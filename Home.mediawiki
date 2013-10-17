@@ -14,7 +14,7 @@ show "heavy" directories deeper than /this-dir.... ordered by size, show size in
 
 == MySQL ==
 === MySQL: add database and database user ===
-* https://github.com/owncloud/documentation/pull/168
+* [https://github.com/owncloud/documentation/pull/168 ownCloud/documentation: add MySQL database and database user]
 
 When you use MySQL or MariaDB, you can create a new database "owncloud" and a new user "ownclouduser" with these lines:
 
