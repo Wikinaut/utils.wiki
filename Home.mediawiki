@@ -1,0 +1,6 @@
+Welcome to the utils wiki!
+
+== owncloud ==
+Convert sqlite to MySQL:
+* http://fabianpeter.de/cloud/owncloud-migrating-from-sqlite-to-mysql/
+
