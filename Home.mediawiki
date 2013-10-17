@@ -1,4 +1,4 @@
-Welcome to the utils wiki!
+Some code or bash sniplets and useful scripts
 
 == Linux ==
 Rename files "from-*.*" to "to-*.*" using Regular Expressions
