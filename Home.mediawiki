@@ -64,7 +64,7 @@ mysql> CREATE USER 'ownclouduser'@'localhost' IDENTIFIED BY 'password';
        EXIT;
 </pre>
 
-=== MySQL dump all databases ===
+=== MySQL dump and zip all databases ===
 ```
 #!/bin/sh
 
