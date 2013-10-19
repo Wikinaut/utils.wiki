@@ -16,6 +16,39 @@ Number of files in a subdirectory
  find /this-dir -type f | wc -l
  find . -type f | wc -l
 
+Zip (or zip and move) all files older than x days<br/>
+Usage:
+ ./zip-all-files-older-than.sh number-of-days [move]
+
+```
+#!/bin/sh
+# 20121217
+
+if [ $1 ] ; then
+
+  UNTIL="$(date "+%Y%m%d" -d "$1 days ago")"
+
+  if [ $2 ] && [ $2 == move ] ; then
+    echo "zip and move all files older than $1 days (until $UNTIL)"
+    find . -daystart -mtime +$(($1-1)) | xargs zip -m files-$UNTIL.zip
+    ls -lh files-$UNTIL.zip
+    df -h
+  else
+    echo "zip all files older than $1 days (until $UNTIL)"
+    find . -daystart -mtime +$(($1-1)) | xargs zip files-$UNTIL.zip
+    ls -lh files-$UNTIL.zip
+    df -h
+  fi
+
+else
+   echo zip all files older than n days
+   echo Usage: $0 n [move]
+fi
+
+exit
+```
+
+
 == MySQL ==
 === MySQL: add database and database user ===
 * [https://github.com/owncloud/documentation/pull/168 ownCloud/documentation: add MySQL database and database user]
