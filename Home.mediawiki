@@ -4,13 +4,17 @@ Some code or bash sniplets and useful scripts
 Rename files "from-*.*" to "to-*.*" using Regular Expressions
  for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
 
-delete files older than 30 days
+Delete files older than 30 days
  find . -mtime +30 | xargs rm
  find . -mtime +30 | xargs rm -Rf (recursive, force = dangerous)
 
-show "heavy" directories deeper than /this-dir.... ordered by size, show size in Megabytes (M) or Gigabytes (G)
+Show "heavy" directories deeper than /this-dir.... ordered by size, show size in Megabytes (M) or Gigabytes (G)
  du -BM /this-dir | sort -nr | head -n 20
  du -BG /this-dir | sort -nr | head -n 20
+
+Number of files in a subdirectory
+ find /this-dir -type f | wc -l
+ find . -type f | wc -l
 
 == MySQL ==
 === MySQL: add database and database user ===
