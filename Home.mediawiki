@@ -140,6 +140,7 @@ mysql> SOURCE <dbname>.sql
 
 == GnuPG ==
 === How to compile GnuPG (gpg) from the github sources ===
+This requires automake version 1.11 (see inside the script how to compile automake 1.11).
 
 ```
 #!/bin/sh
