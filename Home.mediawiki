@@ -139,7 +139,7 @@ mysql> SOURCE <dbname>.sql
 
 
 == GnuPG ==
-* How to compile from the github sources
+=== How to compile from the github sources ===
 
 ```
 #!/bin/sh
