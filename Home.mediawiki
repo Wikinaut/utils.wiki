@@ -138,3 +138,61 @@ mysql> SOURCE <dbname>.sql
 * [http://fabianpeter.de/cloud/owncloud-migrating-from-sqlite-to-mysql/ Convert sqlite to MySQL]
 
 
+== GnuPG ==
+* How to compile from the github sources
+
+```
+#!/bin/sh
+
+echo clone GnuPG with all dependencies from git and compile
+
+NOW="$(date "+%Y%m%d")"
+# tar -czf git-$NOW.tgz npth libgpg-error libgcrypt libassuan libksba pinentry gnupg
+
+# check if automake version == 1.11 ?
+#
+# if not then get and install automake 1.11 using the following steps:
+#
+# wget http://ftp.gnu.org/gnu/automake/automake-1.11.6.tar.gz
+# wget http://ftp.gnu.org/gnu/automake/automake-1.11.6.tar.gz.sig
+# wget ftp://ftp.gnu.org/gnu/gnu-keyring.gpg
+# gpg --verify --keyring ./gnu-keyring.gpg automake-1.11.6.tar.gz.sig
+# tar -xzf automake-1.11.6.tar.gz
+# cd automake-1.11.6/
+# ./configure 
+# make
+# check if automake version == 1.11
+# automake --version
+
+rm -r npth libgpg-error libgcrypt libassuan libksba pinentry gnupg
+
+for i in npth libgpg-error libgcrypt libassuan libksba pinentry gnupg ; do
+
+  git clone git://git.gnupg.org/$i.git
+  # git clone http://git.spodhuis.org/gnupg.org/$i.git
+  cd $i
+  ./autogen.sh
+
+  if [ $i -eq gnupg ] ; then
+    ./configure --enable-maintainer-mode
+  else
+    ./configure --enable-maintainer-mode
+  fi
+
+  make
+  make install
+  cd ..
+
+done
+
+killall gpg-agent
+```
+
+```
+cd /usr/local/src
+./make-gnupg.sh
+
+# check the compiled gpg2 version
+cd /usr/local/src/gnupg/g10
+./gpg2 --version
+```
