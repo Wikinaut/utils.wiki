@@ -198,7 +198,9 @@ cd /usr/local/src/gnupg/g10
 ./gpg2 --version
 ```
 == mailvelope ==
-[http://www.mailvelope.com OpenPGP Encryption for Webmail (client-side encryption, encryption in the browser)]
+* [http://www.mailvelope.com OpenPGP Encryption for Webmail (client-side encryption, encryption in the browser)]
+* https://github.com/toberndo/mailvelope
+
 === How to compile Mailvelope for Firefox from the github sources ===
 
 ```
