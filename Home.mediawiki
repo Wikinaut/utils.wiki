@@ -202,6 +202,7 @@ cd /usr/local/src/gnupg/g10
 * https://github.com/toberndo/mailvelope
 
 === How to compile Mailvelope for Firefox from the github sources ===
+* see https://github.com/toberndo/mailvelope/pull/140
 
 ```
 #!/bin/sh
