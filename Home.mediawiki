@@ -97,7 +97,7 @@ mysqldump -u root -p --all-databases \
 Sequence to generate a compressed and encrypted database dump:
 
 ```
-mysqldump <dbname> -u root -p | gzip - | openssl aes-256-cbc -salt -k <passwort> -out <dbdump>
+mysqldump <dbname> -u root -p | gzip - | openssl aes-256-cbc -salt -k <password> -out <dbdump>
 ```
 
 Example:
@@ -111,7 +111,7 @@ This creates test.gz.aes.
 To decode this on our server use
 
 ```
-gunzip <dbdump> --stdout | openssl aes-256-cbc -d -k <passwort> > <dbname>.sql
+gunzip <dbdump> --stdout | openssl aes-256-cbc -d -k <password> > <dbname>.sql
 ```
 
 Example:
