@@ -92,6 +92,47 @@ mysqldump -u root -p --all-databases \
 --ignore-table=performance_schema.threads | gzip - > mysqldump-alldatabases_$NOW.gz
 ```
 
+=== poor men's file encryption e.g. for database dumps ===
+
+Sequence to generate a compressed and encrypted database dump:
+
+```
+mysqldump <dbname> -u root -p | gzip - | openssl aes-256-cbc -salt -k <passwort> -out <dbdump>
+```
+
+Example:
+
+```
+mysqldump test -u root -p | gzip - | openssl aes-256-cbc -salt -k SeCrEt -out test.gz.aes
+```
+
+This creates test.gz.aes. 
+
+To decode this on our server use
+
+```
+gunzip <dbdump> --stdout | openssl aes-256-cbc -d -k <passwort> > <dbname>.sql
+```
+
+Example:
+
+```
+gunzip test.gz.aes --stdout | openssl aes-256-cbc -d -k SeCrEt > test.sql
+```
+
+Import the database dump in MySQL:
+
+```
+mysql <dbname> -u root -p < <dbname>.sql
+```
+
+or, run the command directly in MySQL:
+
+```
+mysql> use <dbname>;
+mysql> SOURCE <dbname>.sql
+```
+
 == ownCloud ==
 === convert Sqlite to MySQL database ===
 * [http://fabianpeter.de/cloud/owncloud-migrating-from-sqlite-to-mysql/ Convert sqlite to MySQL]
