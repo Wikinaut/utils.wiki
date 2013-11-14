@@ -161,7 +161,7 @@ echo clone GnuPG with all dependencies from git and compile
 # und vorher dafür sorgen das automake 1.11 installiert ist (als automake-1.11 wie bei Debian). 
 # Neuere automakes sind nicht mehr kompatibel
 # - die haben einfach die parallel regression tests per default eingeschaltet
-# - test und ausschalten kann man das nicht so einafch, da ältere automake die Option zum ausschalten nicht kennen.
+# - test und ausschalten kann man das nicht so einfach: ältere automake haben keine Option zum Ausschalten
 #
 # if not then get and install automake 1.11 using the following steps:
 #
