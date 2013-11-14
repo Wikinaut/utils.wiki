@@ -148,10 +148,20 @@ This requires automake version 1.11 (see inside the script how to compile automa
 
 echo clone GnuPG with all dependencies from git and compile
 
-NOW="$(date "+%Y%m%d")"
+# Before actually starting the compilation, 
+# the following two lines can create an ad-hoc backup of the libraries
+# with the date-time as part of the backup filename.
+# These files can be deleted afterwards if everything went fine.
+#
+# NOW="$(date "+%Y%m%d")"
 # tar -czf git-$NOW.tgz npth libgpg-error libgcrypt libassuan libksba pinentry gnupg
 
-# check if automake version == 1.11 ?
+# GnuPG compilation requires automake version 1.11
+#
+# und vorher dafür sorgen das automake 1.11 installiert ist (als automake-1.11 wie bei Debian). 
+# Neuere automakes sind nicht mehr kompatibel
+# - die haben einfach die parallel regression tests per default eingeschaltet
+# - test und ausschalten kann man das nicht so einafch, da ältere automake die Option zum ausschalten nicht kennen.
 #
 # if not then get and install automake 1.11 using the following steps:
 #
@@ -163,6 +173,7 @@ NOW="$(date "+%Y%m%d")"
 # cd automake-1.11.6/
 # ./configure 
 # make
+# AUTOMAKE_SUFFIX=1.11
 # check if automake version == 1.11
 # automake --version
 
