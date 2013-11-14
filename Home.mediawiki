@@ -198,7 +198,6 @@ for i in npth libgpg-error libgcrypt libassuan libksba pinentry gnupg ; do
 
 done
 
-# killall gpg-agent
 pkill gpg-agent
 ```
 
