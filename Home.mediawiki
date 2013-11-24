@@ -250,3 +250,23 @@ cd /usr/local/src
 # check the resulting file
 dir /usr/local/src/mailvelope/dist/mailvelope.firefox.xpi 
 ```
+
+== transcoding and extracting with ffmpeg ==
+=== transcoding AVI => MPEG4 ===
+<pre>
+ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21 -threads 0 "video.mp4"
+</pre>
+=== extract MP3 audio track from video ===
+<pre>
+ffmpeg -i "video.mp4" -vn -ar 44100 -ac 2 -ab 192 -f mp3 "audio-track.mp3"
+</pre>
+=== multiple-file commands ===
+<pre>
+# for datei in "/videos/*.mpg ; do dx=${datei##*/} ; d=${dx%.} ; ffmpeg -i $datei cat /video/*.VOB | ffmpeg -i - -str
+for datei in "/videos/*.mpg ; do dx=${datei##*/} ; d=${dx%.x} ; ffmpeg -i "$datei" -strict -2 -vcodec libx264 "$d" ; done
+</pre>
+
+<pre>
+ffprobe video.mpg
+ffplay video.mpg
+</pre>
