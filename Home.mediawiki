@@ -251,8 +251,39 @@ cd /usr/local/src
 dir /usr/local/src/mailvelope/dist/mailvelope.firefox.xpi 
 ```
 
-== transcoding and extracting with ffmpeg ==
-=== transcoding AVI => MPEG4 ===
+== transcoding and decoding ==
+=== OGG => WAV => MP3 ===
+<pre>
+# script:
+# ogg2mp3.sh
+ogg123 -d wav x.ogg -f out.wav
+ogg123 -d wav x.ogg -f - | lame -q0 -V2 -ms - out.mp3
+ogg123 -d wav x.ogg -f - | lame -q0 --b 256 -ms - out.mp3
+</pre>
+
+=== WMA (or MP3) => WAV ===
+<pre>
+# use mplayer!
+# script wma2wav.bat
+mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao pcm:file="out.wav" "in.wma"
+mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao pcm:file="out.wav" "in.mp3"
+</pre>
+
+=== transcoding ===
+<pre>
+# transcoding to "-V2 -q0 -ms" example
+lame -ms -V2 -q0 -mp3input in.mp3 out.mp3
+# -mp3input is default for mp3 input files. so we can use
+lame -ms -V2 in.mp3 out.mp3
+</pre>
+
+=== play and record streams ===
+<pre>
+mplayer -vc null -vo null -ao pcm:fast:waveheader:file="out.wav" rtsp://stream4.rbb-online/....
+mplayer -dumpstream -dumpfile out.mp3 http://kulturradio.de/livemp3
+</pre>
+
+=== AVI => MPEG4 ===
 <pre>
 ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21 -threads 0 "video.mp4"
 </pre>
