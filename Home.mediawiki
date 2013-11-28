@@ -303,7 +303,7 @@ ffplay video.mpg
 </pre>
 
 == PDF tools ==
-* [http://www.pdflabs.com/docs/pdftk-cli-examples/ PDF Toolkit]
+* see also [http://www.pdflabs.com/docs/pdftk-cli-examples/ PDF Toolkit examples]
 
 Shuffle (collate) two files with 1-sided scans to one 2-sided PDF. The "shuffle" command was introduced in PDFTK 1.44 - October 28, 2010, so you need at least that version (see http://www.pdflabs.com/docs/pdftk-version-history/)
 <pre>
