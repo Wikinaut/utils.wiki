@@ -301,3 +301,15 @@ for datei in "/videos/*.mpg ; do dx=${datei##*/} ; d=${dx%.x} ; ffmpeg -i "$date
 ffprobe video.mpg
 ffplay video.mpg
 </pre>
+
+== PDF tools ==
+Shuffle (collate) two files with 1-sided scans to one 2-sided PDF
+<pre>
+pdftk A=1.pdf B=2.pdf shuffle A Bend-1 output collated.pdf
+</pre>
+file shuffle.bat
+
+Reverse
+<pre>
+pdftk A=1.pdf cat Aend-1 output reversed.pdf
+</pre>
