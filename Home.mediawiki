@@ -16,6 +16,9 @@ Number of files in a subdirectory
  find /this-dir -type f | wc -l
  find . -type f | wc -l
 
+List one level of sub directories
+ find . -maxdepth 1 -type d
+
 Zip (or zip and move) all files older than x days<br/>
 Usage:
  ./zip-all-files-older-than.sh number-of-days [move]
