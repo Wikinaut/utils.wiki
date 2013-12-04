@@ -273,6 +273,14 @@ mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao
 </pre>
 
 === transcoding ===
+Filme transkodieren
+* http://www.zoharbabin.com/build-and-install-ffmpeg-and-x264-on-debian-squeeze-the-dumb-guide
+* http://ubuntuforums.org/showthread.php?t=1564791
+* http://www.ffmpeg.org/documentation.html
+```
+cat /media/DVD_VIDEO_RECORDER/VIDEO_TS/VTS_01_*.VOB | ffmpeg -i - -strict -2 -vcodec libx264 /work/video_all.mp4
+```
+
 <pre>
 # transcoding to "-V2 -q0 -ms" example
 lame -ms -V2 -q0 -mp3input in.mp3 out.mp3
