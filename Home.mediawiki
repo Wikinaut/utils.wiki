@@ -334,7 +334,7 @@ gpg --dump-options
 gpg --dump-options | wc -l
 
 # show the fingerprint of a keyfile without importing it first
-# --with-fingerprint is not a regular command. So the default command (list key data) is used for key material:
+# --with-fingerprint is an option, and not a regular command. But the default command (list key data) is used for the keyfile
 gpg --with-fingerprint KEYFILE
 
 # show internal key structures
