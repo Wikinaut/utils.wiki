@@ -143,6 +143,21 @@ Read https://github.com/owncloud/core/issues/5139#issuecomment-28285731 about re
 
 
 == GnuPG ==
+
+=== GnuPG (gpg) undocumented commands ===
+```
+# show all built-in options (~320 options)
+gpg --dump-options
+gpg --dump-options | wc -l
+
+# show the fingerprint of a keyfile without importing it first
+# --with-fingerprint is an option, and not a regular command. But the default command (list key data) is used for the keyfile
+gpg --with-fingerprint KEYFILE
+
+# show internal key structures
+gpg --list-packets KEYFILE
+```
+
 === How to compile GnuPG (gpg) from the github sources ===
 This requires automake version 1.11 (see inside the script how to compile automake 1.11).
 
@@ -326,17 +341,3 @@ Reverse
 <pre>
 pdftk A=1.pdf cat Aend-1 output reversed.pdf
 </pre>
-
-== GnuPG (gpg) undocumented commands ==
-```
-# show all built-in options (~320 options)
-gpg --dump-options
-gpg --dump-options | wc -l
-
-# show the fingerprint of a keyfile without importing it first
-# --with-fingerprint is an option, and not a regular command. But the default command (list key data) is used for the keyfile
-gpg --with-fingerprint KEYFILE
-
-# show internal key structures
-gpg --list-packets KEYFILE
-```
