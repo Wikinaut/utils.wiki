@@ -227,6 +227,16 @@ cd /usr/local/src
 cd /usr/local/src/gnupg/g10
 ./gpg2 --version
 ```
+
+== Enigmail ==
+=== How to compile Enigmail for Thunderbird from the sources ===
+* see https://admin.hostpoint.ch/pipermail/enigmail-users_enigmail.net/2014-January/001262.html
+* for cross-compilation user
+```
+./configure --host=i686-pc-mingw32
+```
+
+
 == mailvelope ==
 * [http://www.mailvelope.com OpenPGP Encryption for Webmail (client-side encryption, encryption in the browser)]
 * https://github.com/toberndo/mailvelope
