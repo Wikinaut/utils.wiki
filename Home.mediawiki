@@ -232,7 +232,6 @@ cd /usr/local/src/gnupg/g10
 == Enigmail ==
 === How to compile Enigmail for Thunderbird from the sources ===
 * see https://admin.hostpoint.ch/pipermail/enigmail-users_enigmail.net/2014-January/001262.html
-* for cross-compilation user
 * see https://www.enigmail.net/download/source.php
 
 <pre>
@@ -240,7 +239,8 @@ git clone git://git.code.sf.net/p/enigmail/source enigmail ; or
 git clone --branch enigmail-1-4-3 git://git.code.sf.net/p/enigmail/source enigmail
 
 make distclean
-./configure --host=i686-pc-mingw32
+./configure
+./configure --host=i686-pc-mingw32 ; for cross-compilation with http://mxe.cc/
 make
 make xpi
 </pre>
