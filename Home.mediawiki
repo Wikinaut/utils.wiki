@@ -146,7 +146,7 @@ Read https://github.com/owncloud/core/issues/5139#issuecomment-28285731 about re
 == GnuPG ==
 
 === GnuPG (gpg) undocumented commands ===
-```
+<pre>
 # show all built-in options (~320 options)
 gpg --dump-options
 gpg --dump-options | wc -l
@@ -157,12 +157,12 @@ gpg --with-fingerprint KEYFILE
 
 # show internal key structures
 gpg --list-packets KEYFILE
-```
+</pre>
 
 === How to compile GnuPG (gpg) from the github sources ===
 This requires automake version 1.11 (see inside the script how to compile automake 1.11).
 
-```
+<pre>
 #!/bin/sh
 
 echo clone GnuPG with all dependencies from git and compile
@@ -218,24 +218,32 @@ for i in npth libgpg-error libgcrypt libassuan libksba pinentry gnupg ; do
 done
 
 pkill gpg-agent
-```
+</pre>
 
-```
+<pre>
 cd /usr/local/src
 ./make-gnupg.sh
 
 # check the compiled gpg2 version
 cd /usr/local/src/gnupg/g10
 ./gpg2 --version
-```
+</pre>
 
 == Enigmail ==
 === How to compile Enigmail for Thunderbird from the sources ===
 * see https://admin.hostpoint.ch/pipermail/enigmail-users_enigmail.net/2014-January/001262.html
 * for cross-compilation user
-```
+* see https://www.enigmail.net/download/source.php
+
+<pre>
+git clone git://git.code.sf.net/p/enigmail/source enigmail ; or
+git clone --branch enigmail-1-4-3 git://git.code.sf.net/p/enigmail/source enigmail
+
+make distclean
 ./configure --host=i686-pc-mingw32
-```
+make
+make xpi
+</pre>
 
 
 == mailvelope ==
@@ -245,7 +253,7 @@ cd /usr/local/src/gnupg/g10
 === How to compile Mailvelope for Firefox from the github sources ===
 * see https://github.com/toberndo/mailvelope/pull/140
 
-```
+<pre>
 #!/bin/sh
 
 # based on https://github.com/toberndo/mailvelope
@@ -271,14 +279,14 @@ source bin/activate
 
 cd ../mailvelope
 make dist-ff
-```
+</pre>
 
-```
+<pre>
 cd /usr/local/src
 ./make-mailvelope.sh
 # check the resulting file
 dir /usr/local/src/mailvelope/dist/mailvelope.firefox.xpi 
-```
+</pre>
 
 == transcoding and decoding ==
 === OGG => WAV => MP3 ===
@@ -303,9 +311,9 @@ Filme transkodieren
 * http://www.zoharbabin.com/build-and-install-ffmpeg-and-x264-on-debian-squeeze-the-dumb-guide
 * http://ubuntuforums.org/showthread.php?t=1564791
 * http://www.ffmpeg.org/documentation.html
-```
+<pre>
 cat /media/DVD_VIDEO_RECORDER/VIDEO_TS/VTS_01_*.VOB | ffmpeg -i - -strict -2 -vcodec libx264 /work/video_all.mp4
-```
+</pre>
 
 <pre>
 # transcoding to "-V2 -q0 -ms" example
