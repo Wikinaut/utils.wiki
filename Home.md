@@ -23,7 +23,7 @@ Zip (or zip and move) all files older than x days<br/>
 Usage:
  ./zip-all-files-older-than.sh number-of-days [move]
 
-```
+<pre>
 #!/bin/sh
 # 20121217
 
@@ -49,7 +49,7 @@ else
 fi
 
 exit
-```
+</pre>
 
 
 == MySQL ==
@@ -68,7 +68,7 @@ mysql> CREATE USER 'ownclouduser'@'localhost' IDENTIFIED BY 'password';
 </pre>
 
 === MySQL dump and zip all databases ===
-```
+<pre>
 #!/bin/sh
 
 echo dump and zip all databases
@@ -93,48 +93,49 @@ mysqldump -u root -p --all-databases \
 --ignore-table=performance_schema.setup_instruments \
 --ignore-table=performance_schema.setup_timers \
 --ignore-table=performance_schema.threads | gzip - > mysqldump-alldatabases_$NOW.gz
-```
+</pre>
 
 === poor men's file encryption e.g. for database dumps ===
 
 Sequence to generate a compressed and encrypted database dump:
 
-```
+<pre>
 mysqldump <dbname> -u root -p | gzip - | openssl aes-256-cbc -salt -k <password> -out <dbdump>
-```
+</pre>
+
 
 Example:
 
-```
+<pre>
 mysqldump test -u root -p | gzip - | openssl aes-256-cbc -salt -k SeCrEt -out test.gz.aes
-```
+</pre>
 
 This creates test.gz.aes. 
 
 To decode this on our server use
 
-```
+<pre>
 gunzip <dbdump> --stdout | openssl aes-256-cbc -d -k <password> > <dbname>.sql
-```
+</pre>
 
 Example:
 
-```
+<pre>
 gunzip test.gz.aes --stdout | openssl aes-256-cbc -d -k SeCrEt > test.sql
-```
+</pre>
 
 Import the database dump in MySQL:
 
-```
+<pre>
 mysql <dbname> -u root -p < <dbname>.sql
-```
+</pre>
 
 or, run the command directly in MySQL:
 
-```
+<pre>
 mysql> use <dbname>;
 mysql> SOURCE <dbname>.sql
-```
+</pre>
 
 == ownCloud ==
 === convert Sqlite to MySQL database ===
