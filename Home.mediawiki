@@ -246,6 +246,21 @@ make xpi
 </pre>
 
 
+When cross-compiling for windows:
+
+
+# the problem is that install.rdf file is not adapted properly. 
+# You'll have to unzip enigmail.xpi
+# remove a line in file install.rdf:
+
+<pre>
+cd build
+unzip enigmail-1.6-win32-x86-msvc.xpi 
+( edit install.rdf )
+( remove the line "<em:targetPlatform>...</em:platform>" )
+zip -r enigmail-1.6-win32-x86-msvc.xpi *
+</pre>
+
 == mailvelope ==
 * [http://www.mailvelope.com OpenPGP Encryption for Webmail (client-side encryption, encryption in the browser)]
 * https://github.com/toberndo/mailvelope
