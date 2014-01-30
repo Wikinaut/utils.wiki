@@ -240,25 +240,32 @@ git clone --branch enigmail-1-4-3 git://git.code.sf.net/p/enigmail/source enigma
 
 make distclean
 ./configure
-./configure --host=i686-pc-mingw32 ; for cross-compilation with http://mxe.cc/
 make
 make xpi
 </pre>
 
-
-When cross-compiling for windows:
-
-
+<pre>
+# this is no longer needed for cross-compilation (since 28.01.2014)
+# ./configure --host=i686-pc-mingw32 ; for cross-compilation with http://mxe.cc/
+#
+# make distclean
+# ./configure --host=i686-pc-mingw32 ; for cross-compilation with http://mxe.cc/
+# make
+# make xpi
+#
+# When cross-compiling for windows:
 # the problem is that install.rdf file is not adapted properly. 
 # You'll have to unzip enigmail.xpi
 # remove a line in file install.rdf:
-
-<pre>
-cd build
-unzip enigmail-1.6-win32-x86-msvc.xpi 
-( edit install.rdf )
-( remove the line "<em:targetPlatform>...</em:platform>" )
-zip -r enigmail-1.6-win32-x86-msvc.xpi *
+#
+# 
+# cd build
+# unzip enigmail-1.6-win32-x86-msvc.xpi 
+# ( edit install.rdf )
+# ( remove the line "<em:targetPlatform>...</em:platform>" )
+# zip -r enigmail-1.6-win32-x86-msvc.xpi *
+# </pre>
+# ^these steps are no longer needed.
 </pre>
 
 == mailvelope ==
