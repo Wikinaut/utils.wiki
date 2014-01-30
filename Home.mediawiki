@@ -264,7 +264,6 @@ make xpi
 # ( edit install.rdf )
 # ( remove the line "<em:targetPlatform>...</em:platform>" )
 # zip -r enigmail-1.6-win32-x86-msvc.xpi *
-# </pre>
 # ^these steps are no longer needed.
 </pre>
 
