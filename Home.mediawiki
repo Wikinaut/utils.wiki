@@ -159,6 +159,12 @@ gpg --with-fingerprint KEYFILE
 gpg --list-packets KEYFILE
 </pre>
 
+# generate public key from imported old PGP private keys
+gpg --import --allow-non-selfsigned-uid KEYFILE
+
+# check unusable uids
+gpg --show-unsuable-uid
+
 === How to compile GnuPG (gpg) from the github sources ===
 This requires automake version 1.11 (see inside the script how to compile automake 1.11).
 
