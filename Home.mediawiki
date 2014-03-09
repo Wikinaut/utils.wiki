@@ -387,3 +387,20 @@ Reverse
 <pre>
 pdftk A=1.pdf cat Aend-1 output reversed.pdf
 </pre>
+
+== git ==
+=== (github) Create a new repository on the command line ===
+```
+touch README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin git@github.com:username/repo.git
+git push -u origin master
+```
+
+=== (github) Push an existing repository from the command line ===
+```
+git remote add origin git@github.com:username/repo.git
+git push -u origin master
+```
