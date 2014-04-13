@@ -163,6 +163,9 @@ gpg --import --allow-non-selfsigned-uid KEYFILE
 
 # use an old key for encryption
 gpg --e --allow-non-selfsigned-uid recipient
+
+# generate message digests (checksum, file hashes) in all available formats
+gpg --print-md * FILENAME
 </pre>
 
 === How to compile GnuPG (gpg) from the github sources ===
