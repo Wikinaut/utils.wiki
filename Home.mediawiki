@@ -392,6 +392,10 @@ pdftk A=1.pdf cat Aend-1 output reversed.pdf
 </pre>
 
 == git ==
+=== git list all ignored files ===
+```
+git ls-files --others --ignored --exclude-standard
+```
 === (github) Create a new repository on the command line ===
 ```
 touch README.md
