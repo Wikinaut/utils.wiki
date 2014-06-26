@@ -169,7 +169,7 @@ gpg --print-md * FILENAME
 </pre>
 
 === How to compile GnuPG (gpg) from the sources ===
-This requires automake version 1.11 (see inside the script how to compile automake 1.11). The exemplary script shows what you need to compile GnuPG; a few commands require ```root``` privileges.
+This requires automake version 1.11 (see inside the script how to compile automake 1.11). The exemplary script shows what you need to compile GnuPG; a few commands require <code>root</code> privileges.
 
 <pre>
 #!/bin/sh
