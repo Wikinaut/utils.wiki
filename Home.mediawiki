@@ -168,8 +168,8 @@ gpg --e --allow-non-selfsigned-uid recipient
 gpg --print-md * FILENAME
 </pre>
 
-=== How to compile GnuPG (gpg) from the github sources ===
-This requires automake version 1.11 (see inside the script how to compile automake 1.11).
+=== How to compile GnuPG (gpg) from the sources ===
+This requires automake version 1.11 (see inside the script how to compile automake 1.11). The exemplary script shows what you need to compile GnuPG; a few commands require ```root``` privileges.
 
 <pre>
 #!/bin/sh
@@ -186,12 +186,13 @@ echo clone GnuPG with all dependencies from git and compile
 
 # GnuPG compilation requires automake version 1.11
 #
-# und vorher dafür sorgen das automake 1.11 installiert ist (als automake-1.11 wie bei Debian). 
-# Neuere automakes sind nicht mehr kompatibel
-# - die haben einfach die parallel regression tests per default eingeschaltet
-# - test und ausschalten kann man das nicht so einfach: ältere automake haben keine Option zum Ausschalten
+# please make sure that automake 1.11 is installied (automake-1.11 on Debian). 
+# Newer automakes are not compatible, because
+# - these have parallel regression tests enabled by default
+# - old automakes do not have an option for disabling
 #
-# if not then get and install automake 1.11 using the following steps:
+# if you have a recent automake:
+# for compiling GnuPG install automake 1.11 using the following steps:
 #
 # wget http://ftp.gnu.org/gnu/automake/automake-1.11.6.tar.gz
 # wget http://ftp.gnu.org/gnu/automake/automake-1.11.6.tar.gz.sig
@@ -221,12 +222,12 @@ for i in npth libgpg-error libgcrypt libassuan libksba pinentry gnupg ; do
   fi
 
   make
-  make install
+  sudo make install
   cd ..
 
 done
 
-pkill gpg-agent
+sudo pkill gpg-agent
 </pre>
 
 <pre>
