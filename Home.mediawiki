@@ -188,7 +188,7 @@ echo clone GnuPG with all dependencies from git and compile
 
 # GnuPG compilation requires automake version 1.11
 #
-# please make sure that automake 1.11 is installied (automake-1.11 on Debian). 
+# please make sure that automake 1.11 is installed (automake-1.11 on Debian). 
 # Newer automakes are not compatible, because
 # - these have parallel regression tests enabled by default
 # - old automakes do not have an option for disabling
