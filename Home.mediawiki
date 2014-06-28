@@ -167,6 +167,15 @@ gpg --e --allow-non-selfsigned-uid recipient
 # generate message digests (checksum, file hashes) in all available formats
 # the "*" must be quoted to avoid command line expansion (globbing) on operating systems like Linux
 gpg --print-md "*" FILENAME
+
+# set better hash defaults in ~/.gnupg/gpg.conf 
+personal-digest-preferences SHA512
+cert-digest-algo SHA512
+default-preference-list SHA512 SHA384 SHA256 SHA224 AES256 AES192 AES CAST5 ZLIB BZIP2 ZIP Uncompressed
+
+# create and verify a detached ascii armored signature file for FILENAME
+gpg --detach-sign -a FILENAME
+gpg --verify -v FILENAME.asc
 </pre>
 
 === How to compile GnuPG (gpg) from the sources ===
