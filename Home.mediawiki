@@ -176,6 +176,9 @@ default-preference-list SHA512 SHA384 SHA256 SHA224 AES256 AES192 AES CAST5 ZLIB
 # create and verify a detached ascii armored signature file for FILENAME
 gpg --detach-sign -a FILENAME
 gpg --verify -v FILENAME.asc
+
+# clear the passphrase cache.  Call that before leaving the computer.
+gpgconf --reload gpg-agent
 </pre>
 
 === How to compile GnuPG (gpg) from the sources ===
