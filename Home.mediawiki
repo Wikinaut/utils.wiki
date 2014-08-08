@@ -412,26 +412,29 @@ pdftk A=1.pdf cat Aend-1 output reversed.pdf
 
 == git ==
 === How top compare branches, items... ===
-The compare page lets you do this. This Help article explains how to use the compare page:
+Add <code>/compare</code> to the branch url.
 
-https://help.github.com/articles/comparing-commits-across-time
+Still a missing feature (I asked Github to implement a button, or show a link for that).
+
+The [https://help.github.com/articles/comparing-commits-across-time compare help] article explains how to use the compare page.
 
 === git list all ignored files ===
-```
+<pre>
 git ls-files --others --ignored --exclude-standard
-```
+</pre>
+
 === (github) Create a new repository on the command line ===
-```
+<pre>
 touch README.md
 git init
 git add README.md
 git commit -m "first commit"
 git remote add origin git@github.com:username/repo.git
 git push -u origin master
-```
+</pre>
 
 === (github) Push an existing repository from the command line ===
-```
+<pre>
 git remote add origin git@github.com:username/repo.git
 git push -u origin master
-```
+</pre>
