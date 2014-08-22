@@ -51,6 +51,12 @@ fi
 exit
 </pre>
 
+=== show OS, kernel and distribution version ===
+<pre>
+cat /proc/version
+uname -a
+lsb_release -a
+</pre>
 
 == MySQL ==
 === MySQL: add database and database user ===
