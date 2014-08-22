@@ -426,22 +426,22 @@ To get to the compare view, append <b><code>/compare</code></b> to your reposito
 Still a missing feature (I asked Github to implement a button, or show a link for that). The [https://help.github.com/articles/comparing-commits-across-time compare help] article explains how to use the compare page.
 
 === git list all ignored files ===
-<pre>
-git ls-files --others --ignored --exclude-standard
-</pre>
+ git ls-files --others --ignored --exclude-standard
+
+=== git squash the last 3 commits ===
+: → ''Source: http://stackoverflow.com/questions/5189560/squash-my-last-x-commits-together-using-git''
+: → http://stackoverflow.com/a/5201642
+ git reset --soft HEAD~3
+ git commit --edit -m "$(git log --format=%B --reverse HEAD..HEAD@{1})"
 
 === (github) Create a new repository on the command line ===
-<pre>
-touch README.md
-git init
-git add README.md
-git commit -m "first commit"
-git remote add origin git@github.com:username/repo.git
-git push -u origin master
-</pre>
+ touch README.md
+ git init
+ git add README.md
+ git commit -m "first commit"
+ git remote add origin git@github.com:username/repo.git
+ git push -u origin master
 
 === (github) Push an existing repository from the command line ===
-<pre>
-git remote add origin git@github.com:username/repo.git
-git push -u origin master
-</pre>
+ git remote add origin git@github.com:username/repo.git
+ git push -u origin master
