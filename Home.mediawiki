@@ -1,24 +1,28 @@
 Some code or bash sniplets and useful scripts
 
 == Linux ==
+=== Rename files using RE ===
 Rename files "from-*.*" to "to-*.*" using Regular Expressions
  for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
 
+=== Delete files older than … ===
 Delete files older than 30 days
  find . -mtime +30 | xargs rm
  find . -mtime +30 | xargs rm -Rf (recursive, force = dangerous)
 
+=== Show heavy directories ===
 Show "heavy" directories deeper than /this-dir.... ordered by size, show size in Megabytes (M) or Gigabytes (G)
  du -BM /this-dir | sort -nr | head -n 20
  du -BG /this-dir | sort -nr | head -n 20
 
-Number of files in a subdirectory
+=== Show number of files in a subdirectory ===
  find /this-dir -type f | wc -l
  find . -type f | wc -l
 
-List one level of sub directories
+=== List on level of subdirectories ===
  find . -maxdepth 1 -type d
 
+=== Zip all files older than … ===
 Zip (or zip and move) all files older than x days<br/>
 Usage:
  ./zip-all-files-older-than.sh number-of-days [move]
@@ -51,12 +55,11 @@ fi
 exit
 </pre>
 
-=== show OS, kernel and distribution version ===
-<pre>
-cat /proc/version
-uname -a
-lsb_release -a
-</pre>
+=== Show version of operation system, kernel and distribution ===
+ cat /proc/version
+ uname -a
+ lsb_release -a
+
 
 == MySQL ==
 === MySQL: add database and database user ===
