@@ -429,10 +429,9 @@ Still a missing feature (I asked Github to implement a button, or show a link fo
  git ls-files --others --ignored --exclude-standard
 
 === git squash the last 3 commits ===
-: → ''Source: http://stackoverflow.com/questions/5189560/squash-my-last-x-commits-together-using-git''
-: → http://stackoverflow.com/a/5201642
+: → ''Source: http://stackoverflow.com/questions/5189560/squash-my-last-x-commits-together-using-git http://stackoverflow.com/a/5201642''
  git reset --soft HEAD~3
- git commit --edit -m "$(git log --format=%B --reverse HEAD..HEAD@{1})"
+ git commit --edit -m"$(git log --format=%B --reverse HEAD..HEAD@{1})"
 
 === (github) Create a new repository on the command line ===
  touch README.md
