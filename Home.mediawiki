@@ -230,11 +230,11 @@ echo clone GnuPG with all dependencies from git and compile
 # check if automake version == 1.11
 # automake --version
 
-rm -r npth libgpg-error libgcrypt libassuan libksba pinentry gnupg
+rm -rf npth libgpg-error libgcrypt libassuan libksba pinentry gnupg
 
 for i in npth libgpg-error libgcrypt libassuan libksba pinentry gnupg ; do
 
-  git clone git://git.gnupg.org/$i.git
+  git clone --depth 1 git://git.gnupg.org/$i.git
 
   # Alternative location in case the other cannot be accessed:
   # git clone http://git.spodhuis.org/gnupg.org/$i.git
