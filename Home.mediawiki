@@ -386,7 +386,7 @@ lame -ms -V2 in.mp3 out.mp3
 
 === playing with audio pitch correction (i.e. original pitch) ===
  mplayer -af scaletempo <file>
-increase/decrease playing speed +/-10% <pre>[]</pre>, by factor 2, 1/2 <pre>{}</pre>
+increase/decrease playing speed +/-10% <code>[]</code>, by factor 2, 1/2 <code>{}</code>
 
 
 === AVI => MPEG4 ===
