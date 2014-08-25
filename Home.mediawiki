@@ -381,10 +381,11 @@ lame -ms -V2 in.mp3 out.mp3
 </pre>
 
 === play and record streams ===
-<pre>
-mplayer -vc null -vo null -ao pcm:fast:waveheader:file="out.wav" rtsp://stream4.rbb-online/....
-mplayer -dumpstream -dumpfile out.mp3 http://kulturradio.de/livemp3
-</pre>
+ mplayer -vc null -vo null -ao pcm:fast:waveheader:file="out.wav" rtsp://stream4.rbb-online/....
+ mplayer -dumpstream -dumpfile out.mp3 http://kulturradio.de/livemp3
+
+=== playing with pitch correction (i.e. original pitch) ===
+ mplayer -af scaletempo <file>
 
 === AVI => MPEG4 ===
 <pre>
