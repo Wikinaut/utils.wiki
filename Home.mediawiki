@@ -384,8 +384,10 @@ lame -ms -V2 in.mp3 out.mp3
  mplayer -vc null -vo null -ao pcm:fast:waveheader:file="out.wav" rtsp://stream4.rbb-online/....
  mplayer -dumpstream -dumpfile out.mp3 http://kulturradio.de/livemp3
 
-=== playing with pitch correction (i.e. original pitch) ===
+=== playing with audio pitch correction (i.e. original pitch) ===
  mplayer -af scaletempo <file>
+increase/decrease playing speed +/-10% <pre>[]</pre>, by factor 2, 1/2 <pre>{}</pre>
+
 
 === AVI => MPEG4 ===
 <pre>
