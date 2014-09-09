@@ -67,7 +67,7 @@ exit
 or use sysbench, see [http://developer-blog.net/hardware/benchmark/]
  sysbench --test=cpu --cpu-max-prime=20000 run
 
-or vanitygen.
+or [https://github.com/samr7/vanitygen vanitygen].
 
 
 == MySQL ==
