@@ -275,6 +275,22 @@ cd /usr/local/src/gnupg/g10
 ./gpg2 --version
 </pre>
 
+
+=== how to prune (trim) your public key ===
+(not tested)
+
+# backup the .gnupg directory
+# export your key and store it in a safe place
+# start key-editor: gpg --edit-key YourID
+# selected expired subkeys  (i.e. key 1), the selected subkey is marked with "*"
+# delete this subkey with "delkey"
+# remove with "uid number" and "deluid" not needed further User-IDs
+# exit the gpg key-editor
+# re-import your own key which is now of minimal size
+# re-import your own private key from step 2
+# check whether your key is complete. If not: restore the backup from step 1
+
+
 == Enigmail ==
 === How to compile Enigmail for Thunderbird from the sources ===
 * see https://admin.hostpoint.ch/pipermail/enigmail-users_enigmail.net/2014-January/001262.html
