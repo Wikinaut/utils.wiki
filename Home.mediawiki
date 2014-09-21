@@ -282,7 +282,7 @@ cd /usr/local/src/gnupg/g10
 # backup the .gnupg directory
 # export your key and store it in a safe place
 # start key-editor: gpg --edit-key YourID
-# selected expired subkeys  (i.e. key 1), the selected subkey is marked with "*"
+# selected expired subkeys  (e.g. key 1), the selected subkey is marked with "*"
 # delete this subkey with "delkey"
 # remove with "uid number" and "deluid" not needed further User-IDs
 # exit the gpg key-editor
