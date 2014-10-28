@@ -1,4 +1,4 @@
-Some code or bash sniplets and useful scripts
+Code or bash sniplets and useful scripts
 
 == Linux ==
 === Rename files using RE ===
@@ -56,6 +56,7 @@ exit
 </pre>
 
 === Show version of operation system, kernel and distribution ===
+: see also http://www.sysadminslife.com/linux/quicktipp-installierte-linux-distribution-anzeigen-und-version-herausfinden/
  cat /proc/version
  uname -a
  lsb_release -a
