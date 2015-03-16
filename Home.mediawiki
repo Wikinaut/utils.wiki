@@ -372,7 +372,7 @@ cd /usr/local/src
 dir /usr/local/src/mailvelope/dist/mailvelope.firefox.xpi 
 </pre>
 
-== transcoding and decoding ==
+== Audio and Video transcoding and decoding ==
 === OGG => WAV => MP3 ===
 <pre>
 # script:
