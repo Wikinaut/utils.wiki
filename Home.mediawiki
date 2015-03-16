@@ -414,6 +414,13 @@ lame -ms -V2 in.mp3 out.mp3
  mplayer -af scaletempo <file>
 increase/decrease playing speed +/-10% <code>[]</code>, by factor 2, 1/2 <code>{}</code>
 
+== adjusting volume ==
+<pre>
+# detect volume
+ffmpeg -i infile.mp4 -af "volumedetect" -f null /dev/null
+# adjust volume
+ffmpeg -i infile.mp4 -vcodec copy -af "volume=20dB" output_20dB.mp4
+</pre>
 
 === AVI => MPEG4 ===
 <pre>
