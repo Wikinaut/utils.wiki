@@ -414,7 +414,7 @@ lame -ms -V2 in.mp3 out.mp3
  mplayer -af scaletempo <file>
 increase/decrease playing speed +/-10% <code>[]</code>, by factor 2, 1/2 <code>{}</code>
 
-== adjusting volume ==
+=== adjusting volume ===
 <pre>
 # detect volume
 ffmpeg -i infile.mp4 -af "volumedetect" -f null /dev/null
