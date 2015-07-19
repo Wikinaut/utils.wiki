@@ -447,6 +447,32 @@ ffplay video.mpg
 montage *.jpg -thumbnail 1200x1200 -set caption %f -background grey40 -pointsize 40 +polaroid -background white -geometry +1+1 -tile 10x20 -title "caption text" polaroid.jpg
 </pre>
 
+=== manipulate and merge animated Gif sequences ===
+Problem:
+
+You have an animated gif and want 
+* to zoom into a certain area A in the source sequence bound by (xa1,ya1), (xa2,ya2)
+* move and enlarge a certain different area B (xb1,yb1), (xb2,yb2) ; and
+* create (merge) into a new output sequence.
+
+The example has area A (250,200),(385,325) and area B (5,5),(57,27)
+
+<pre>
+convert \( $1 -coalesce -crop (xa2-xa1)x(ya2-ya1)+x1a+y1a -resize 500x500 +repage \) -coalesce null: \( $1 -coalesce -crop (xb2-xb1)x(yb2-yb1)+xb1+yb1 +repage -resize 120x120 \) -geometry +40+90 -layers Composite $2
+</pre>
+
+<pre>
+#!/bin/bash
+
+# see http://www.imagemagick.org/Usage/anim_mods/#merging
+# convert x.gif -coalesce -crop 125x135+250+200 -resize 500x500 +repage z.gif
+# convert x.gif -coalesce -crop 52x22+5+5 +repage z1.gif
+# convert z.gif -coalesce null: \( z1.gif -resize 120x120 -coalesce \) -geometry +40+90 -layers Composite z2.gif
+
+convert \( $1 -coalesce -crop 125x135+250+200 -resize 500x500 +repage \) -coalesce null: \( $1 -coalesce -crop 52x22+5+5 +repage -resize 120x120 \) -geometry +40+90 -layers Composite $2
+</pre>
+
+
 == PDF tools ==
 * see also [http://www.pdflabs.com/docs/pdftk-cli-examples/ PDF Toolkit examples]
 
