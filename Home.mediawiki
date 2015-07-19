@@ -450,10 +450,10 @@ montage *.jpg -thumbnail 1200x1200 -set caption %f -background grey40 -pointsize
 === manipulate and merge animated Gif sequences ===
 Problem:
 
-You have an animated gif and want 
-* to zoom into a certain area A in the source sequence bound by (xa1,ya1), (xa2,ya2)
-* move and enlarge a certain different area B (xb1,yb1), (xb2,yb2) ; and
-* create (merge) into a new output sequence.
+You have an animated gif and want to
+* zoom into an area A in the source sequence bound by (xa1,ya1), (xa2,ya2)
+* move and enlarge another area B (xb1,yb1), (xb2,yb2) ; and
+* merge both parts into a new output sequence.
 
 The example has area A (250,200),(385,325) and area B (5,5),(57,27)
 
