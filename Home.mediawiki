@@ -476,6 +476,11 @@ convert \( $1 -coalesce -crop 125x135+250+200 -resize 500x500 +repage \) -coales
 == PDF tools ==
 * see also [http://www.pdflabs.com/docs/pdftk-cli-examples/ PDF Toolkit examples]
 
+Add several PDFs into a single output PDF
+<pre>
+pdftk 1.pdf 2.pdf ... output collated.pdf
+</pre>
+
 Shuffle (collate) two files with 1-sided scans to one 2-sided PDF. The "shuffle" command was introduced in PDFTK 1.44 - October 28, 2010, so you need at least that version (see http://www.pdflabs.com/docs/pdftk-version-history/)
 
 file shuffle.bat:
