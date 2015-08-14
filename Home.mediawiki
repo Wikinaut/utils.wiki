@@ -382,12 +382,20 @@ ogg123 -d wav x.ogg -f - | lame -q0 -V2 -ms - out.mp3
 ogg123 -d wav x.ogg -f - | lame -q0 --b 256 -ms - out.mp3
 </pre>
 
-=== WMA (or MP3) => WAV ===
+=== WMA or MP3 => WAV ===
 <pre>
 # use mplayer!
 # script wma2wav.bat
 mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao pcm:file="out.wav" "in.wma"
 mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao pcm:file="out.wav" "in.mp3"
+</pre>
+
+=== WMA => OGG or MP3 ===
+<pre>
+# use wma2ogg.pl which is an mplayer tool script in /usr/lib/mplayer
+# see https://help.ubuntu.com/community/MPlayerTips
+# script wma2ogg.pl
+/usr/lib/mplayer/wma2ogg.pl -lame -t mp3 -f <filename.WMA> 
 </pre>
 
 === text-to-speech ===
