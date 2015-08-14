@@ -390,6 +390,11 @@ mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao
 mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao pcm:file="out.wav" "in.mp3"
 </pre>
 
+=== text-to-speech ===
+<pre>
+espeak -f <filename.txt> -s 150 -vde --stdout | lame -h -V2 - "filename.mp3"
+</pre>
+
 === transcoding ===
 Filme transkodieren
 * http://www.zoharbabin.com/build-and-install-ffmpeg-and-x264-on-debian-squeeze-the-dumb-guide
