@@ -7,8 +7,10 @@ Rename files "from-*.*" to "to-*.*" using Regular Expressions
 
 === Delete files older than … ===
 Delete files older than 30 days
- find . -mtime +30 | xargs rm
- find . -mtime +30 | xargs rm -Rf (recursive, force = dangerous)
+ find . -mtime +30 -print0 | xargs -0 rm
+ find . -mtime +30 -print0 | xargs -0 rm -Rf (recursive, force = dangerous)
+
+See http://stackoverflow.com/questions/16758525/use-xargs-with-filenames-containing-whitespaces for the use of -print0 and -0 options to allow filenames with white spaces.
 
 === Show heavy directories ===
 Show "heavy" directories deeper than /this-dir.... ordered by size, show size in Megabytes (M) or Gigabytes (G)
