@@ -491,10 +491,14 @@ convert \( $1 -coalesce -crop 125x135+250+200 -resize 500x500 +repage \) -coales
 == PDF tools ==
 * see also [http://www.pdflabs.com/docs/pdftk-cli-examples/ PDF Toolkit examples]
 
+=== collate (concatenate) ===
+
 Add several PDFs into a single output PDF
 <pre>
 pdftk 1.pdf 2.pdf ... output collated.pdf
 </pre>
+
+=== Shuffle ===
 
 Shuffle (collate) two files with 1-sided scans to one 2-sided PDF. The "shuffle" command was introduced in PDFTK 1.44 - October 28, 2010, so you need at least that version (see http://www.pdflabs.com/docs/pdftk-version-history/)
 
@@ -503,12 +507,12 @@ file shuffle.bat:
 pdftk A=1.pdf B=2.pdf shuffle A Bend-1 output collated.pdf
 </pre>
 
-Reverse
+=== Reverse page sequence ===
 <pre>
 pdftk A=1.pdf cat Aend-1 output reversed.pdf
 </pre>
 
-* scale all pages in  PDF to A4
+=== scale all pages in  PDF to A4 ===
 
 http://stackoverflow.com/a/14538863/731798 has a working one-liner, which simply can be used as an after-burner to the output of pdf-redact-tools -merge :
 
