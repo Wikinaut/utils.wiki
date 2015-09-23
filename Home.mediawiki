@@ -527,6 +527,8 @@ pdfjam-pocketmod - make an 8-page PDF document into a pocket-sized booklet
 
 <pre>
 pdfjam --help
+pdfjam-pocketmod --help
+pdfjam-pocketmod <in.pdf> --outfile <out.pdf>
 </pre>
 
 == git ==
