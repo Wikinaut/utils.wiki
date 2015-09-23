@@ -520,6 +520,14 @@ http://stackoverflow.com/a/14538863/731798 has a working one-liner, which simply
 gs -o out.pdf -sDEVICE=pdfwrite -sPAPERSIZE=a4 -dFIXEDMEDIA -dPDFFitPage -dCompatibilityLevel=1.4 in.pdf
 </pre>
 
+=== create an 8 page pocketmod booklet ===
+* see http://linux.die.net/man/1/pdfjam-pocketmod
+pdfjam-pocketmod - make an 8-page PDF document into a pocket-sized booklet 
+
+<pre>
+pdfjam --help
+</pre>
+
 == git ==
 === How to compare branches, items... ===
 To get to the compare view, append <b><code>/compare</code></b> to your repository's path.
