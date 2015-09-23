@@ -522,6 +522,7 @@ gs -o out.pdf -sDEVICE=pdfwrite -sPAPERSIZE=a4 -dFIXEDMEDIA -dPDFFitPage -dCompa
 
 === create an 8 page pocketmod booklet ===
 * see http://linux.die.net/man/1/pdfjam-pocketmod
+* http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/firth/software/pdfjam
 pdfjam-pocketmod - make an 8-page PDF document into a pocket-sized booklet 
 
 <pre>
