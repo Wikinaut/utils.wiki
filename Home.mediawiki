@@ -531,6 +531,12 @@ pdfjam-pocketmod --help
 pdfjam-pocketmod <in.pdf> --outfile <out.pdf>
 </pre>
 
+
+=== create a blank PDF page ===
+<pre>
+echo "" | ps2pdf -sPAPERSIZE=a4 - blank.pdf
+</pre>
+
 == git ==
 === How to compare branches, items... ===
 To get to the compare view, append <b><code>/compare</code></b> to your repository's path.
