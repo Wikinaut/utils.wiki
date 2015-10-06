@@ -463,6 +463,10 @@ montage *.jpg -thumbnail 1200x1200 -set caption %f -background grey40 -pointsize
 montage *.jpg -thumbnail 1200x1200 -set caption %f -background grey40 -pointsize 40 -polaroid 0 -background white -geometry +1+1 -tile 10x20 -title "caption text" polaroid.jpg
 </pre>
 
+
+=== create jpg file with about 3 MB size ===
+convert in.png -define jpeg:extent=3MB out-3MB.jpg
+
 === manipulate and merge animated Gif sequences ===
 Problem:
 
