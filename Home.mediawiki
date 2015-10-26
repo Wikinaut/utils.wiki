@@ -556,6 +556,10 @@ Still a missing feature (I asked Github to implement a button, or show a link fo
  git reset --soft HEAD~3
  git commit --edit -m"$(git log --format=%B --reverse HEAD..HEAD@{1})"
 
+=== How to remove files listed in gitignore ===
+https://stackoverflow.com/questions/13541615/how-to-remove-files-that-are-listed-in-the-gitignore-but-still-on-the-repositor
+ git ls-files -i -z --exclude-from=.gitignore | xargs -0 git rm --cached
+
 === (github) Create a new repository on the command line ===
  touch README.md
  git init
