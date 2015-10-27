@@ -571,3 +571,7 @@ https://stackoverflow.com/questions/13541615/how-to-remove-files-that-are-listed
 === (github) Push an existing repository from the command line ===
  git remote add origin git@github.com:username/repo.git
  git push -u origin master
+
+=== Generate fully-flavoured apk filename with app_name, versionName, versionCode, git hash ===
+Generate fully-flavoured apk filename with app_name, versionName, versionCode, git hash 
+https://gist.github.com/Wikinaut/d3eb229e1dd1ec703f00
