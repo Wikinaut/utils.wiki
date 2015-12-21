@@ -72,6 +72,14 @@ or use sysbench, see [http://developer-blog.net/hardware/benchmark/]
 
 or [https://github.com/samr7/vanitygen vanitygen].
 
+=== Full system backup with rsync ===
+https://wiki.archlinux.org/index.php/Full_system_backup_with_rsync
+<pre>
+ ; show overall progress info and transfer speed instead of huge list of files.
+ rsync -aAX --info=progress2 --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /* /path/to/backup/folder
+ ; show huge list of files
+ rsync -aAXv --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /* /path/to/backup/folder
+</pre>
 
 == MySQL ==
 === MySQL: add database and database user ===
