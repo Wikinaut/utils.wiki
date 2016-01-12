@@ -462,6 +462,10 @@ for datei in "/videos/*.mpg ; do dx=${datei##*/} ; d=${dx%.x} ; ffmpeg -i "$date
 </pre>
 
 <pre>
+for i in *.flv;do ffmpeg -i "${i%.*}".flv -acodec copy -vcodec libx264 -threads 0 "${i%.*}".mp4;done  
+</pre>
+
+<pre>
 ffprobe video.mpg
 ffplay video.mpg
 </pre>
