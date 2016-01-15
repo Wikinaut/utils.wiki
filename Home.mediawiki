@@ -517,6 +517,12 @@ Add several PDFs into a single output PDF
 pdftk 1.pdf 2.pdf ... output collated.pdf
 </pre>
 
+Sort by name and add all pdf files into a single output PDF
+<pre>
+pdftk $(ls *.pdf | sort -n) cat output all.pdf
+</pre>
+https://stackoverflow.com/questions/14639206/how-can-i-pass-all-arguments-with-xargs-in-middle-of-command-in-linux
+
 === Shuffle ===
 
 Shuffle (collate) two files with 1-sided scans to one 2-sided PDF. The "shuffle" command was introduced in PDFTK 1.44 - October 28, 2010, so you need at least that version (see http://www.pdflabs.com/docs/pdftk-version-history/)
