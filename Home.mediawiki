@@ -522,6 +522,7 @@ convert \( $1 -coalesce -crop 125x135+250+200 -resize 500x500 +repage \) -coales
 # convert -format *.tif *.png
 
 # perspective control with Shift-N
+# Install http://www.shiftn.de/ . On Linux, use it under WINE !
 
 size="1920x1080"
 # size="1280x1024"
