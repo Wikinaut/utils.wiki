@@ -506,6 +506,38 @@ convert \( $1 -coalesce -crop (xa2-xa1)x(ya2-ya1)+x1a+y1a -resize 500x500 +repag
 convert \( $1 -coalesce -crop 125x135+250+200 -resize 500x500 +repage \) -coalesce null: \( $1 -coalesce -crop 52x22+5+5 +repage -resize 120x120 \) -geometry +40+90 -layers Composite $2
 </pre>
 
+=== create a movie from still images, add their directory and filenames as caption, make 10:6 and 4:3 movies ===
+<pre>
+!#/bin/bash
+
+# rewrite filenames to contain parent directory name
+# for f in */* ; do cp $f "../all/$(dirname $f) - $(basename $f)"; done
+
+# rename filenames
+# for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
+
+# sort
+# ls -ls | sort -k9
+
+# convert -format *.tif *.png
+
+# perspective control with Shift-N
+
+size="1920x1080"
+# size="1280x1024"
+
+# resize to letterbox format, preserve aspect ratio
+for f in *.png; do convert "$f" -resize $size -background black -compose Copy -gravity center -extent $size "$f"; done
+
+# add filename as annotation. Use pointsize 40 for 1920x1080, pointsize 28 for 1280x1024
+for f in *.png; do convert "$f" -gravity South -undercolor '#88888880' -font "Consolas" -pointsize 40 -fill yellow -annotate 0 "%t" "$f"; done
+
+# https://trac.ffmpeg.org/wiki/Create%20a%20video%20slideshow%20from%20images
+# http://www.itforeveryone.co.uk/image-to-video.html
+
+# make movie from images (use pix_fmt to create a compatible stream for older decoders)
+ffmpeg -framerate 1/10 -pattern_type glob -i '*.png' -c:v libx264 -r 25 -pix_fmt yuv420p "out-${size}.mp4"
+</pre>
 
 == PDF tools ==
 * see also [http://www.pdflabs.com/docs/pdftk-cli-examples/ PDF Toolkit examples]
