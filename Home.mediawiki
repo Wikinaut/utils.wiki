@@ -519,25 +519,34 @@ convert \( $1 -coalesce -crop 125x135+250+200 -resize 500x500 +repage \) -coales
 # sort
 # ls -ls | sort -k9
 
-# convert -format *.tif *.png
+# if you need this
+# mogrify -format *.tif *.png
 
 # perspective control with Shift-N
 # Install http://www.shiftn.de/ . On Linux, use it under WINE !
+# ShiftN can process jpg, tif, bmp but cannot process png!
+
+# for png input images:
+# env WINEPREFIX="/home/benutzer/.wine";for i in *.png;do convert "${i%.*}.png" -format tif "${i%.*}.tif";wine C:\\Program\ Files\ \(x86\)\\ShiftN\\ShiftN.exe "${i%.*}.tif" "${i%.*}" A4; done
+
+# or for tif input images (ShiftN "A4" output is tif, see http://www.shiftn.de/ShiftN_Funktionsweise.html )
+env WINEPREFIX="/home/benutzer/.wine";for i in *.tif;do wine C:\\Program\ Files\ \(x86\)\\ShiftN\\ShiftN.exe "${i%.*}.tif" "${i%.*}" A4;done
+
 
 size="1920x1080"
 # size="1280x1024"
 
 # resize to letterbox format, preserve aspect ratio
-for f in *.png; do convert "$f" -resize $size -background black -compose Copy -gravity center -extent $size "$f"; done
+for f in *.tif; do convert "$f" -resize $size -background black -compose Copy -gravity center -extent $size "$f"; done
 
 # add filename as annotation. Use pointsize 40 for 1920x1080, pointsize 28 for 1280x1024
-for f in *.png; do convert "$f" -gravity South -undercolor '#88888880' -font "Consolas" -pointsize 40 -fill yellow -annotate 0 "%t" "$f"; done
+for f in *.tif; do convert "$f" -gravity South -undercolor '#88888880' -font "Consolas" -pointsize 40 -fill yellow -annotate 0 "%t" "$f"; done
 
 # https://trac.ffmpeg.org/wiki/Create%20a%20video%20slideshow%20from%20images
 # http://www.itforeveryone.co.uk/image-to-video.html
 
 # make movie from images (use pix_fmt to create a compatible stream for older decoders)
-ffmpeg -framerate 1/10 -pattern_type glob -i '*.png' -c:v libx264 -r 25 -pix_fmt yuv420p "out-${size}.mp4"
+ffmpeg -framerate 1/10 -pattern_type glob -i '*.tif' -c:v libx264 -r 25 -pix_fmt yuv420p "out-${size}.mp4"
 </pre>
 
 == PDF tools ==
