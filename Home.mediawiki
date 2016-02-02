@@ -434,6 +434,7 @@ lame -ms -V2 in.mp3 out.mp3
 
 === subtitleing ===
 https://stackoverflow.com/questions/8672809/use-ffmpeg-to-add-text-subtitles
+http://stackoverflow.com/a/13125122/731798
 Linux users use Aegisub program http://www.aegisub.org/
 
 <pre>
