@@ -431,6 +431,17 @@ lame -ms -V2 -q0 -mp3input in.mp3 out.mp3
 lame -ms -V2 in.mp3 out.mp3
 </pre>
 
+
+=== subtitleing ==
+https://stackoverflow.com/questions/8672809/use-ffmpeg-to-add-text-subtitles
+Linux users use Aegisub program http://www.aegisub.org/
+
+<pre>
+# if you have an srt file, then convert to ass
+ffmpeg -i 1.srt 1.ass
+ffmpeg -i 1.mp4 -vf ass="1.ass" out-with-subtitles.mp4
+</pre>
+
 === play and record streams ===
  mplayer -vc null -vo null -ao pcm:fast:waveheader:file="out.wav" rtsp://stream4.rbb-online/....
  mplayer -dumpstream -dumpfile out.mp3 http://kulturradio.de/livemp3
