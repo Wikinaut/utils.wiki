@@ -443,6 +443,16 @@ ffmpeg -i 1.srt 1.ass
 ffmpeg -i 1.mp4 -vf ass="1.ass" out-with-subtitles.mp4
 </pre>
 
+<pre>
+!#/bin/bash
+for i in *.ass do
+  # encode ("burn") subtitle files into video files
+  # use yuv420 for compatibility with old decoders 
+  ffmpeg -i 1.mp4 -vf ass=$i -c:v libx264 -r 25 -pix_fmt yuv420p ${i%.*}.mp4
+done
+</pre>
+
+
 === play and record streams ===
  mplayer -vc null -vo null -ao pcm:fast:waveheader:file="out.wav" rtsp://stream4.rbb-online/....
  mplayer -dumpstream -dumpfile out.mp3 http://kulturradio.de/livemp3
