@@ -435,7 +435,10 @@ lame -ms -V2 in.mp3 out.mp3
 === subtitleing ===
 https://stackoverflow.com/questions/8672809/use-ffmpeg-to-add-text-subtitles
 http://stackoverflow.com/a/13125122/731798
-Linux users use Aegisub program http://www.aegisub.org/
+
+Requirements:
+
+Install Aegisub program http://www.aegisub.org/ for editing subtitles. Install ffmpeg as the "Swiss Army Knife" for video processing including "hard-subbing" (to burn subtitles into the video).
 
 <pre>
 # if you have an srt file, then convert to ass
