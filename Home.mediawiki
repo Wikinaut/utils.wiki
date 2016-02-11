@@ -670,3 +670,8 @@ https://stackoverflow.com/questions/13541615/how-to-remove-files-that-are-listed
 === Generate fully-flavoured apk filename with app_name, versionName, versionCode, git hash ===
 Generate fully-flavoured apk filename with app_name, versionName, versionCode, git hash 
 https://gist.github.com/Wikinaut/d3eb229e1dd1ec703f00
+
+=== Audio mixer circuits ===
+* http://www.next.gr/audio/mixers/
+* http://www.all-electric.com/schematic/simp_mix.htm
+
