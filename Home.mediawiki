@@ -443,7 +443,8 @@ Install Aegisub program http://www.aegisub.org/ for editing subtitles. Install f
 <pre>
 # if you have an srt file, then convert to ass
 ffmpeg -i 1.srt 1.ass
-ffmpeg -i 1.mp4 -vf ass="1.ass" out-with-subtitles.mp4
+# use yuv420 for compatibility with old decoders
+ffmpeg -i "video-without-subtitles.mp4" -vf ass="subtitle-textfile.ass" -c:v libx264 -r 25 -pix_fmt yuv420p "video-with-subtitles.mp4"
 </pre>
 
 <pre>
