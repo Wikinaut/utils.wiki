@@ -675,3 +675,7 @@ https://gist.github.com/Wikinaut/d3eb229e1dd1ec703f00
 * http://www.next.gr/audio/mixers/
 * http://www.all-electric.com/schematic/simp_mix.htm
 
+== Let's Encrypt ==
+<pre>
+./letsencrypt-auto renew --force-renewal --agree-tos --rsa-key-size 4096
+</pre>
