@@ -424,6 +424,12 @@ Filme transkodieren
 cat /media/DVD_VIDEO_RECORDER/VIDEO_TS/VTS_01_*.VOB | ffmpeg -i - -strict -2 -vcodec libx264 /work/video_all.mp4
 </pre>
 
+# mp4 to ogg vorbis audio and video
+# https://trac.ffmpeg.org/wiki/TheoraVorbisEncodingGuide
+<pre>
+ffmpeg -i input.mp4 -codec:v libtheora -qscale:v 7 -codec:a libvorbis -qscale:a 5 output.ogv
+</pre>
+
 <pre>
 # transcoding to "-V2 -q0 -ms" example
 lame -ms -V2 -q0 -mp3input in.mp3 out.mp3
