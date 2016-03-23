@@ -60,6 +60,7 @@ exit
 === Show version of operation system, kernel and distribution ===
 : see also http://www.sysadminslife.com/linux/quicktipp-installierte-linux-distribution-anzeigen-und-version-herausfinden/
  cat /proc/version
+ cat /etc/os-release
  uname -a
  lsb_release -a
 
