@@ -85,6 +85,9 @@ Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_bac
 
 
 == MySQL ==
+== How to reset your root MySQL password ==
+* http://www.codero.com/knowledge-base/questions/296/How+to+reset+your+root+MySQL+password
+
 === MySQL: add database and database user ===
 * [https://github.com/owncloud/documentation/pull/168 ownCloud/documentation: add MySQL database and database user]
 
