@@ -85,7 +85,10 @@ Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_bac
 
 
 == MySQL ==
-== How to reset your root MySQL password ==
+=== How to set UTF-8 as default character set ===
+* https://stackoverflow.com/questions/3513773/change-mysql-default-character-set-to-utf-8-in-my-cnf
+
+=== How to reset your root MySQL password ===
 * http://www.codero.com/knowledge-base/questions/296/How+to+reset+your+root+MySQL+password
 
 === MySQL: add database and database user ===
