@@ -135,6 +135,10 @@ mysqldump -u root -p \
 --ignore-table=performance_schema.threads | gzip - > mysqldump-alldatabases_$NOW.gz
 </pre>
 
+=== add debian-sys-maint user ===
+* https://www.spiller.me/error-error-running-shared-postrotate-script-for-varlogmysqllog/
+* http://www.electrictoolbox.com/restore-debian-sys-maint-mysql-user/
+
 === poor men's file encryption e.g. for database dumps ===
 
 Sequence to generate a compressed and encrypted database dump:
