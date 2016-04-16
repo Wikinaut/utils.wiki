@@ -57,6 +57,19 @@ fi
 exit
 </pre>
 
+=== Number of cpus ===
+* http://www.gtkdb.de/index_7_1483.html
+<pre>
+echo; echo "PHYSICAL CPUs:"; 
+grep "physical id" /proc/cpuinfo | sort | uniq | wc -l;
+
+echo; echo "CPU Cores:";
+grep "cpu cores" /proc/cpuinfo | uniq;
+
+echo; echo  "VIRTUAL PROCESSORS:";
+grep "^processor" /proc/cpuinfo
+</pre>
+
 === Show version of operation system, kernel and distribution ===
 : see also http://www.sysadminslife.com/linux/quicktipp-installierte-linux-distribution-anzeigen-und-version-herausfinden/
  cat /proc/version
