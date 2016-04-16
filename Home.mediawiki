@@ -57,7 +57,7 @@ fi
 exit
 </pre>
 
-=== Number of cpus ===
+=== Number of CPUs, Cores ===
 * http://www.gtkdb.de/index_7_1483.html
 <pre>
 echo; echo "PHYSICAL CPUs:"; 
