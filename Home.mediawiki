@@ -124,9 +124,11 @@ mysql> CREATE USER 'ownclouduser'@'localhost' IDENTIFIED BY 'password';
 
 echo dump and zip all databases
 # http://serverfault.com/questions/331057/mysqldump-unknown-table-engine-performance-schema
+# http://www.sysadminslife.com/linux/mysql-warning-skipping-the-data-of-table-mysql-event-debian-ubuntu/
 NOW="$(date "+%Y%m%d")"
 mysqldump -u root -p \
 --all-databases \
+--events \
 --default-character-set=utf8 --skip-set-charset \
 --ignore-table=performance_schema.cond_instances \
 --ignore-table=performance_schema.events_waits_current \
