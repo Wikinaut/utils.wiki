@@ -39,7 +39,7 @@ Usage:
  ./zip-all-files-older-than.sh number-of-days [move]
 
 <pre>
-#!/bin/sh
+#!/bin/bash
 # 20121217
 
 if [ $1 ] ; then
@@ -129,7 +129,7 @@ mysql> CREATE USER 'ownclouduser'@'localhost' IDENTIFIED BY 'password';
 
 === MySQL dump and zip all databases ===
 <pre>
-#!/bin/sh
+#!/bin/bash
 
 echo dump and zip all databases
 # http://serverfault.com/questions/331057/mysqldump-unknown-table-engine-performance-schema
@@ -255,7 +255,7 @@ gpgconf --reload gpg-agent
 This requires automake version 1.11 (see http://lists.gnupg.org/pipermail/gnupg-devel/2014-June/028537.html and see inside the script how to compile automake 1.11). The exemplary script shows what you need to compile GnuPG; a few commands require <code>root</code> privileges.
 
 <pre>
-#!/bin/sh
+#!/bin/bash
 
 echo clone GnuPG with all dependencies from git and compile
 
@@ -387,7 +387,7 @@ make xpi
 * see https://github.com/toberndo/mailvelope/pull/140
 
 <pre>
-#!/bin/sh
+#!/bin/bash
 
 # based on https://github.com/toberndo/mailvelope
 
