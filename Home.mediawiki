@@ -26,7 +26,7 @@ Show "heavy" directories deeper than /this-dir.... ordered by size, show size in
  du -BM /this-dir | sort -nr | head -n 20
  du -BG /this-dir | sort -nr | head -n 20
 
-=== Show top level directory size only, and print on printer ==
+=== Show top level directory size only, and print on printer ===
  du -h --max-depth=1 | lpr
 
 === Show number of files in a subdirectory ===
