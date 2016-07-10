@@ -116,6 +116,8 @@ Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_bac
  find . -depth -type d -empty -delete
 </pre>
 
+=== TYM Time Machine using rsync ===
+* https://github.com/laurent22/rsync-time-backup
 
 == MySQL ==
 === How to set UTF-8 as default character set ===
