@@ -119,6 +119,11 @@ Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_bac
 === TYM Time Machine using rsync ===
 * https://github.com/laurent22/rsync-time-backup
 
+=== Convert *.rpm to *.deb packages ===
+* for x64 CPUs and with execution of embedded scripts
+ sudo alien -c --target=amd64 package.rpm
+
+
 == MySQL ==
 === How to set UTF-8 as default character set ===
 * https://stackoverflow.com/questions/3513773/change-mysql-default-character-set-to-utf-8-in-my-cnf
