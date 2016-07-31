@@ -552,6 +552,16 @@ ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21
 <pre>
 ffmpeg -i "video.mp4" -vn -ar 44100 -ac 2 -ab 192k -f mp3 "audio-track.mp3"
 </pre>
+
+=== Export and import covert art to ID3 tags ===
+
+Export cover art image
+ ffmpeg -i file.mp3 cover-image.jpg
+
+Import cover art image
+ ffmpeg -i "infile.mp3" -i "cover-image.jpg" -codec:a copy -map_metadata 0 -map 0 -map 1 "outfile-with-image.mp3"
+
+
 === multiple-file commands ===
 <pre>
 # for datei in "/videos/*.mpg ; do dx=${datei##*/} ; d=${dx%.} ; ffmpeg -i $datei cat /video/*.VOB | ffmpeg -i - -str
