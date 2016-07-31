@@ -553,12 +553,12 @@ ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21
 ffmpeg -i "video.mp4" -vn -ar 44100 -ac 2 -ab 192k -f mp3 "audio-track.mp3"
 </pre>
 
-=== Export and import covert art to ID3 tags ===
+=== Export and import album cover art image to ID3 tags ===
 
-Export cover art image
+Export cover image
  ffmpeg -i file.mp3 cover-image.jpg
 
-Import cover art image
+Import cover image
  ffmpeg -i "infile.mp3" -i "cover-image.jpg" -codec:a copy -map_metadata 0 -map 0 -map 1 "outfile-with-image.mp3"
 
 
