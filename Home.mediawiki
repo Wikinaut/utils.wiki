@@ -548,6 +548,7 @@ ffmpeg -i infile.mp4 -vcodec copy -af "volume=20dB" output_20dB.mp4
 <pre>
 ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21 -threads 0 "video.mp4"
 </pre>
+
 === extract MP3 audio track from video ===
 <pre>
 ffmpeg -i "video.mp4" -vn -codec:a copy -f mp3 "audio-track.mp3" 
@@ -556,13 +557,15 @@ ffmpeg -i "video.mp4" -vn -ar 44100 -ac 2 -ab 192k -f mp3 "audio-track.mp3"
 </pre>
 
 === Export and import album cover art image to ID3 tags ===
-
 Export cover image
  ffmpeg -i file.mp3 cover-image.jpg
 
 Import cover image
  ffmpeg -i "infile.mp3" -i "cover-image.jpg" -codec:a copy -map_metadata 0 -map 0 -map 1 "outfile-with-image.mp3"
 
+=== Concatenate MP3 files ===
+* https://wiki.ubuntuusers.de/Skripte/MP3_Zusammenf%C3%BChren/
+* http://m.heise.de/ct/hotline/MP3-Dateien-aneinanderhaengen-2734598.html?wt_ref=https%3A%2F%2Ft.co%2FVWsaZlcXdY&wt_t=1469979409299 use mp3wrap
 
 === multiple-file commands ===
 <pre>
