@@ -564,8 +564,8 @@ Import cover image
  ffmpeg -i "infile.mp3" -i "cover-image.jpg" -codec:a copy -map_metadata 0 -map 0 -map 1 "outfile-with-image.mp3"
 
 === Concatenate MP3 files ===
-* https://wiki.ubuntuusers.de/Skripte/MP3_Zusammenf%C3%BChren/
-* http://m.heise.de/ct/hotline/MP3-Dateien-aneinanderhaengen-2734598.html?wt_ref=https%3A%2F%2Ft.co%2FVWsaZlcXdY&wt_t=1469979409299 use mp3wrap
+* https://wiki.ubuntuusers.de/Skripte/MP3_Zusammenführen/
+* www.heise.de/ct/hotline/MP3-Dateien-aneinanderhaengen-2734598.html use mp3wrap
 
 === multiple-file commands ===
 <pre>
