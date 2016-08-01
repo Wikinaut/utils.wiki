@@ -550,6 +550,8 @@ ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21
 </pre>
 === extract MP3 audio track from video ===
 <pre>
+ffmpeg -i "video.mp4" -vn -codec:a copy -f mp3 "audio-track.mp3" 
+or
 ffmpeg -i "video.mp4" -vn -ar 44100 -ac 2 -ab 192k -f mp3 "audio-track.mp3"
 </pre>
 
