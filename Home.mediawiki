@@ -549,6 +549,10 @@ ffmpeg -i infile.mp4 -vcodec copy -af "volume=20dB" output_20dB.mp4
 ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21 -threads 0 "video.mp4"
 </pre>
 
+=== length of an audio file ===
+* https://video.stackexchange.com/a/16618
+ echo $(sox audio.mp3 -n stat 2>&1 | sed -n 's#^Length (seconds):[^0-9]*\([0-9.]*\)$#\1#p')
+
 === extract MP3 audio track from video ===
 <pre>
 ffmpeg -i "video.mp4" -vn -codec:a copy -f mp3 "audio-track.mp3" 
