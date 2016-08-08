@@ -99,14 +99,19 @@ or use sysbench, see [http://developer-blog.net/hardware/benchmark/]
 or [https://github.com/samr7/vanitygen vanitygen].
 
 === Full system backup with rsync ===
-https://wiki.archlinux.org/index.php/Full_system_backup_with_rsync<br/>
+Rsync has two major modes of operation: the modes are dependent on the absence or presence of the trailing slash on the source directory. You need to add the trailing slash, otherwise, a folder called "x" is created inside the "x" folder that we specify as destination.
+
+* https://serverfault.com/questions/529287/rsync-creates-a-directory-with-the-same-name-inside-of-destination-directory 
+* http://www.jveweb.net/en/archives/2010/11/synchronizing-folders-with-rsync.html
+
+* https://wiki.archlinux.org/index.php/Full_system_backup_with_rsync<br/>
 Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_backup_with_rsync#Boot_requirements
 <pre>
  ; show overall progress info and transfer speed instead of huge list of files.
- rsync -aAX --info=progress2 --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /* /path/to/backup/folder
+ rsync -aAX --info=progress2 --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /path-to-backup/ /path/to/backup/folder
 
  ; show huge list of files
- rsync -aAXv --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /* /path/to/backup/folder
+ rsync -aAXv --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /path-to-backup/ /path/to/backup/folder
 
  ; Using rsync to move (not copy) files between directories
  ; https://unix.stackexchange.com/questions/43957/using-rsync-to-move-not-copy-files-between-directories
