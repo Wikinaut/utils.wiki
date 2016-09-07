@@ -649,7 +649,7 @@ convert \( $1 -coalesce -crop 125x135+250+200 -resize 500x500 +repage \) -coales
 # ls -ls | sort -k9
 
 # if you need this
-# mogrify -format *.tif *.png
+# mogrify -format tif *.png
 
 # perspective control with Shift-N
 # Install http://www.shiftn.de/ . On Linux, use it under WINE !
