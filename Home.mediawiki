@@ -567,6 +567,14 @@ or
 ffmpeg -i "video.mp4" -vn -ar 44100 -ac 2 -ab 192k -f mp3 "audio-track.mp3"
 </pre>
 
+=== extract AAC audio track from video ===
+make sure that ffmpeg only extracts and does not re-encode
+https://askubuntu.com/a/437799
+https://askubuntu.com/questions/437798/how-to-extract-aac-audio-from-an-mp4-file-to-m4a
+<pre>
+ffmpeg -i input.mp4 -vn -c:a copy output.m4a
+</pre>
+
 === Export and import album cover art image to ID3 tags ===
 Export cover image
  ffmpeg -i file.mp3 cover-image.jpg
