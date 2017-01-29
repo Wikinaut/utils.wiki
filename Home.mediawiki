@@ -677,6 +677,7 @@ size="1920x1080"
 for f in *.tif; do convert "$f" -resize $size -background black -compose Copy -gravity center -extent $size "$f"; done
 
 # add filename as annotation. Use pointsize 40 for 1920x1080, pointsize 28 for 1280x1024
+# to list the available font names, use $ convert -list font | grep Font
 for f in *.tif; do convert "$f" -gravity South -undercolor '#88888880' -font "Consolas" -pointsize 40 -fill yellow -annotate 0 "%t" "$f"; done
 
 # https://trac.ffmpeg.org/wiki/Create%20a%20video%20slideshow%20from%20images
