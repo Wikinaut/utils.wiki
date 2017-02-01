@@ -724,8 +724,9 @@ pdftk A=1.pdf cat Asouth output rotated.pdf
 
 === shuffle a paperbook which long-edge is scanned as "short-edge" to 2-sided portrait format ===
 <pre>
-pdftk A=1.pdf B=1.pdf shuffle A1-endoddleft B1-endevenright output out.pdf
+pdftk A=in.pdf shuffle AoddLeft AevenRight output out.pdf
 </pre>
+
 === scale all pages in  PDF to A4 ===
 
 http://stackoverflow.com/a/14538863/731798 has a working one-liner, which simply can be used as an after-burner to the output of pdf-redact-tools -merge :
