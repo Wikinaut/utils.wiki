@@ -718,7 +718,9 @@ pdftk A=1.pdf cat Aend-1 output reversed.pdf
 </pre>
 
 === Rotate pages 180° ===
+<pre>
 pdftk A=1.pdf cat Asouth output rotated.pdf
+</pre>
 
 === shuffle a paperbook which long-edge is scanned as "short-edge" to 2-sided portrait format ===
 <pre>
