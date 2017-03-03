@@ -89,6 +89,11 @@ grep "^processor" /proc/cpuinfo
  uname -a
  lsb_release -a
 
+=== remount read/write ===
+<pre>
+mount -o remount,rw /media/user/device /media/user/device
+</pre>
+
 === CPU benchmark for the command line ===
 * [http://akaul.de/linux-cpu-benchmark-fur-die-console/]
  time echo "scale=4000; a(1)*4" | bc -l
