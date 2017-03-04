@@ -732,6 +732,29 @@ pdftk A=1.pdf cat Asouth output rotated.pdf
 pdftk A=in.pdf shuffle AoddLeft AevenRight output out.pdf
 </pre>
 
+
+=== Split PDF into half (decutshuffler) ===
+"When you scanned the two-sided DIN-A4-sheets of a DIN-A5-booklet with your scanner, and you want its single pages in the correct sequence", or
+"How to split PDF pages with double page layout in two, down the middle. Splitting one A4 into two A5 pages is a great example." then use this code:
+
+<pre>
+!/bin/bash
+# split pdf in half
+
+fn="${1%.*}"
+
+# mutool is part of mupdf-tools
+mutool poster -x 0.5 "$fn.pdf" "$fn.tmp.pdf"
+pdftk A="$fn.tmp.pdf" cat A1-endodd Aend-2even output "$fn.split.pdf"
+rm "$fn.tmp.pdf"
+</pre>
+
+Other possibilities and sources:
+* https://superuser.com/questions/505176/converting-a-multi-sheet-per-page-pdf-to-single-sheet-per-page
+* https://www.sejda.com/split-pdf-down-the-middle
+* https://superuser.com/questions/437148/how-to-split-a-pdf-onto-multiple-pages-on-command-line?noredirect=1&lq=1
+
+
 === scale all pages in  PDF to A4 ===
 
 http://stackoverflow.com/a/14538863/731798 has a working one-liner, which simply can be used as an after-burner to the output of pdf-redact-tools -merge :
