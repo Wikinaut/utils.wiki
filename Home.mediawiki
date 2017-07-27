@@ -820,5 +820,10 @@ https://gist.github.com/Wikinaut/d3eb229e1dd1ec703f00
 
 == Let's Encrypt ==
 <pre>
+old:
 ./letsencrypt-auto renew --force-renewal --agree-tos --rsa-key-size 4096
 </pre>
+
+== lumen to watt ==
+* http://www.rapidtables.com/calc/light/how-watt-to-lumen.htm
+
