@@ -92,6 +92,7 @@ grep "^processor" /proc/cpuinfo
  cat /proc/version
  cat /etc/os-release
  uname -a
+ uname -mrs
  lsb_release -a
 
 === remount read/write ===
