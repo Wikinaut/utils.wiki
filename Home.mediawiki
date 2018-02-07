@@ -772,6 +772,13 @@ http://stackoverflow.com/a/14538863/731798 has a working one-liner, which simply
 gs -o out.pdf -sDEVICE=pdfwrite -sPAPERSIZE=a4 -dFIXEDMEDIA -dPDFFitPage -dCompatibilityLevel=1.4 in.pdf
 </pre>
 
+=== Change resolution and compression ===
+
+Example:
+<pre>
+convert -density 300 -compress jpeg -quality 40 in.pdf out.pdf
+</pre>
+
 === create an 8 page pocketmod booklet ===
 * see http://linux.die.net/man/1/pdfjam-pocketmod
 * http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/firth/software/pdfjam
