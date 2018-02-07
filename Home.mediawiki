@@ -772,11 +772,16 @@ http://stackoverflow.com/a/14538863/731798 has a working one-liner, which simply
 gs -o out.pdf -sDEVICE=pdfwrite -sPAPERSIZE=a4 -dFIXEDMEDIA -dPDFFitPage -dCompatibilityLevel=1.4 in.pdf
 </pre>
 
-=== Change resolution and compression ===
+=== change PDF resolution and compression ===
 
 Example:
 <pre>
-convert -density 300 -compress jpeg -quality 40 in.pdf out.pdf
+convert -density 300 -compress jpeg -quality 20 in.pdf out.pdf
+</pre>
+
+Better Quality:
+<pre>
+convert -density 300 -compress jpeg -quality 50 in.pdf out.pdf
 </pre>
 
 === create an 8 page pocketmod booklet ===
