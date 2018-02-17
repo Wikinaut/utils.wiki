@@ -621,8 +621,9 @@ ffplay video.mpg
 == ImageMagick/Convert Image tools ==
 
 === generate canonical image filenames (filename from EXIF date) ===
+The -P option preserves the original file modification date.
 <pre>
-alias r2d='exiftool -d %Y%m%d-%H%M%S%%-c.%%e "-FileName<DateTimeOriginal"'
+alias r2d='exiftool -P -d %Y%m%d-%H%M%S%%-c.%%e "-FileName<DateTimeOriginal"'
 </pre>
 
 === Create a polaroid-style overview image ===
