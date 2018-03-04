@@ -550,6 +550,10 @@ sed -e "0,/^Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, E
  mplayer -af scaletempo -speed 0.5 <file>
 increase/decrease playing speed +/-10% <code>[ ]</code>, by factor 2, 1/2 <code>{ }</code>
 
+=== speed up a video ===
+https://trac.ffmpeg.org/wiki/How%20to%20speed%20up%20/%20slow%20down%20a%20video
+ ffmpeg -i infile.mp4 -filter_complex "[0:v]setpts=0.5*PTS[v];[0:a]atempo=2.0[a]" -map "[v]" -map "[a]" outfile.mp4
+
 === adjusting volume without transcoding ===
 <pre>
 # detect volume
