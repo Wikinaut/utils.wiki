@@ -136,6 +136,7 @@ Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_bac
 
 === TYM Time Machine using rsync ===
 * https://github.com/laurent22/rsync-time-backup
+* https://github.com/thomas-mc-work/rtb-wrapper rtb-wrapper: Allows creating backup profiles in config files. Handles both backup and restore operations.
 
 === Convert *.rpm to *.deb packages ===
 * for x64 CPUs and with execution of embedded scripts
