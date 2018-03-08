@@ -119,18 +119,18 @@ Rsync has two major modes of operation: the modes are dependent on the absence o
 Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_backup_with_rsync#Boot_requirements
 <pre>
  ; show overall progress info and transfer speed instead of huge list of files.
- rsync -aAX --info=progress2 --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /path-to-backup/ /path/to/backup/folder
+ rsync -aAX --info=progress2 --log-file="/home/benutzer/rsync.log" --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /path-to-backup/ /path/to/backup/folder
 
  ; show huge list of files
- rsync -aAXv --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /path-to-backup/ /path/to/backup/folder
+ rsync -aAXv --log-file="/home/benutzer/rsync.log" --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} /path-to-backup/ /path/to/backup/folder
 
- sudo rsync --dry-run -aAXv --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found","/home/*/.thumbnails/*","/home/*/Trash/*","/home/*/.cache"} / .
+ sudo rsync --dry-run -aAXv --log-file="/root/rsync.log" --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found","/home/*/.thumbnails/*","/home/*/Trash/*","/home/*/.cache"} / .
 
  ; Using rsync to move (not copy) files between directories
  ; https://unix.stackexchange.com/questions/43957/using-rsync-to-move-not-copy-files-between-directories
  ; https://wiki.ubuntuusers.de/rsync/
  ; https://wiki.archlinux.org/index.php/rsync
- rsync -avh -e ssh --progress --remove-source-files /home/user/mystuff/* user@external.server:/path/to/backup
+ rsync -avh -e ssh --progress --log-file="/home/benutzer/rsync.log" --remove-source-files /home/user/mystuff/* user@external.server:/path/to/backup
  find . -depth -type d -empty -delete
 </pre>
 
