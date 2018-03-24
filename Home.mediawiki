@@ -646,6 +646,8 @@ mogrify -define jpeg:extent=2MB *.jpg
 
 === How to make an animated gif ===
 https://itila.blogspot.de/2010/02/how-to-make-animated-gif-with-small.html
+https://www.imagemagick.org/Usage/anim_basics/
+https://www.imagemagick.org/Usage/anim_opt/#optimize
 <pre>
 convert -delay 70 -loop 0 *.png anim.gif
 </pre>
