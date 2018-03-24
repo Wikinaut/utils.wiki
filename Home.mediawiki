@@ -644,6 +644,12 @@ convert in.png -define jpeg:extent=2MB out-2MB.jpg
 mogrify -define jpeg:extent=2MB *.jpg
 </pre>
 
+=== How to make an animated gif ===
+https://itila.blogspot.de/2010/02/how-to-make-animated-gif-with-small.html
+<pre>
+convert -delay 70 -loop 0 *.png anim.gif
+</pre>
+
 === manipulate and merge animated Gif sequences ===
 Problem:
 
