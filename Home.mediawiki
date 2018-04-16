@@ -721,8 +721,7 @@ for f in *.tif; do convert "$f" -gravity South -undercolor '#88888880' -font "Co
 ffmpeg -framerate 1/10 -pattern_type glob -i '*.tif' -c:v libx264 -r 25 -pix_fmt yuv420p "out-${size}.mp4"
 </pre>
 
-== SVG ==
-# How to convert png to svg in Inkscape
+== Convert PNG to SVG in Inkscape ==
 https://www.youtube.com/watch?v=KRkx8kjmXZw
 
 == PDF tools ==
