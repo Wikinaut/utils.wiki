@@ -142,6 +142,8 @@ Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_bac
 * for x64 CPUs and with execution of embedded scripts
  sudo alien -c --target=amd64 package.rpm
 
+=== dpkg: how to remove all packages marked as rc ===
+https://linuxprograms.wordpress.com/2010/05/12/remove-packages-marked-rc/
 
 == MySQL ==
 === How to set UTF-8 as default character set ===
