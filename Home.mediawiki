@@ -89,11 +89,13 @@ grep "^processor" /proc/cpuinfo
 
 === Show version of operation system, kernel and distribution ===
 : see also http://www.sysadminslife.com/linux/quicktipp-installierte-linux-distribution-anzeigen-und-version-herausfinden/
+: https://linuxconfig.org/check-what-debian-version-you-are-running-on-your-linux-system
  cat /proc/version
  cat /etc/os-release
  uname -a
  uname -mrs
  lsb_release -a
+ hostnamectl
 
 === remount read/write ===
 <pre>
