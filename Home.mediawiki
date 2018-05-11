@@ -164,8 +164,16 @@ shell> mysql -u root -p
 mysql> CREATE USER 'ownclouduser'@'localhost' IDENTIFIED BY 'password';
        CREATE DATABASE IF NOT EXISTS owncloud;
        GRANT ALL PRIVILEGES ON owncloud.* TO 'ownclouduser'@'localhost' IDENTIFIED BY 'password';
+or
+       GRANT CREATE,ALTER,SELECT,INSERT,UPDATE,DELETE ON owncloud.* TO 'ownclouduser'@'localhost' IDENTIFIED BY 'password';
+
        FLUSH PRIVILEGES;
        EXIT;
+</pre>
+
+=== Dump MySQL table schema (table structure) without data ===
+<pre>
+mysqldump -u root -p --no-data dbname > schema.sql
 </pre>
 
 === MySQL dump and zip all databases ===
