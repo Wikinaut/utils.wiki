@@ -38,6 +38,9 @@ Show "heavy" directories deeper than /this-dir.... ordered by size, show size in
  find /this-dir -type f | wc -l
  find . -type f | wc -l
 
+=== List files only ===
+ ls -p | grep -v /
+
 === List on level of subdirectories ===
  find . -maxdepth 1 -type d
 
