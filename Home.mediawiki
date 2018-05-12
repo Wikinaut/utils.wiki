@@ -823,6 +823,7 @@ convert -density 300 -compress jpeg -quality 50 in.pdf out.pdf
 * see http://linux.die.net/man/1/pdfjam-pocketmod
 * http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/firth/software/pdfjam
 pdfjam-pocketmod - make an 8-page PDF document into a pocket-sized booklet 
+* debian users: https://packages.debian.org/search?keywords=pdfjam (install textlive-extra-utils)
 
 <pre>
 pdfjam --help
