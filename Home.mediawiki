@@ -41,7 +41,7 @@ Show "heavy" directories deeper than /this-dir.... ordered by size, show size in
 === List files only ===
  ls -p | grep -v /
 
-=== List on level of subdirectories ===
+=== List only one level of subdirectories ===
  find . -maxdepth 1 -type d
 
 === Zip all files older than … ===
