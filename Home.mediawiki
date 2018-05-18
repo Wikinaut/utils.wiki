@@ -822,6 +822,22 @@ Better Quality:
 convert -density 300 -compress jpeg -quality 50 in.pdf out.pdf
 </pre>
 
+
+* https://github.com/tavinus/pdfScale
+* https://stackoverflow.com/questions/7446552/resizing-a-pdf-using-ghostscript
+
+Place in your ~/.bash_aliases:
+```
+function pdfresize() {
+  gs -sDEVICE=pdfwrite -sPAPERSIZE=a4 -dColorConversionStrategy=/LeaveColorUnchanged -dAutoRotatePages=/None \
+  -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook -dFIXEDMEDIA -dPDFFitPage -dNOPAUSE -dQUIET -dBATCH \
+  -sOutputFile="${1%.*}.reduz.pdf" "${1}"
+}
+
+```
+pdfresize <filename>
+
+
 === create an 8 page pocketmod booklet ===
 * see http://linux.die.net/man/1/pdfjam-pocketmod
 * http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/firth/software/pdfjam
