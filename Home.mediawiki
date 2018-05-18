@@ -835,7 +835,7 @@ function pdfresize() {
 }
 
 ```
-pdfresize <filename>
+pdfresize filename
 
 
 === create an 8 page pocketmod booklet ===
