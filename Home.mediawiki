@@ -740,8 +740,16 @@ ffmpeg -framerate 1/10 -pattern_type glob -i '*.tif' -c:v libx264 -r 25 -pix_fmt
 https://www.youtube.com/watch?v=KRkx8kjmXZw
 
 <pre>
-* Path → Trace Bitmap
-  → Colors (yes)
+* Select Path → Trace Bitmap
+
+  → Colors: yes
+  → Scans: 2
+  → ok
+
+* Drag it down to separate:
+
+  → Top is the SVG
+  → Bottom: PNG (delete)
 
 </pre>
 
