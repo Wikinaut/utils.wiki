@@ -588,6 +588,11 @@ ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21
 </pre>
 
 === Convert a Smartphone's Portrait Video into Landscape, with ffmpeg ===
+* https://photography.tutsplus.com/de/tutorials/how-to-create-horizontal-video-from-vertical-video-in-just-1-step--cms-28102
+<pre>
+ffmpeg -i in.mp4 -filter_complex '[0:v]scale=ih*16/9:-1,boxblur=luma_radius=min(h\,w)/20:luma_power=1:chroma_radius=min(cw\,ch)/20:chroma_power=1[bg];[bg][0:v]overlay=(W-w)/2:(H-h)/2,crop=h=iw*9/16' out.mp4
+</pre>
+
 * https://www.rigacci.org/wiki/doku.php/doc/appunti/linux/video/fix_smartphone_portrait_videos
 * Glove and Boots: "Say 'no' to vertical videos" https://www.youtube.com/watch?v=Bt9zSfinwFA
 
