@@ -587,6 +587,10 @@ ffmpeg -i infile.mp4 -vcodec copy -af "volume=20dB" output_20dB.mp4
 ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21 -threads 0 "video.mp4"
 </pre>
 
+=== Convert a Smartphone's Portrait Video into Landscape, with ffmpeg ===
+* https://www.rigacci.org/wiki/doku.php/doc/appunti/linux/video/fix_smartphone_portrait_videos
+* Glove and Boots: "Say 'no' to vertical videos" https://www.youtube.com/watch?v=Bt9zSfinwFA
+
 === length of an audio file ===
 * https://video.stackexchange.com/a/16618
  echo $(sox audio.mp3 -n stat 2>&1 | sed -n 's#^Length (seconds):[^0-9]*\([0-9.]*\)$#\1#p')
