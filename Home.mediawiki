@@ -578,6 +578,16 @@ ffmpeg -i infile.mp4 -af "volumedetect" -f null /dev/null
 ffmpeg -i infile.mp4 -vcodec copy -af "volume=20dB" output_20dB.mp4
 </pre>
 
+=== ffmpeg concatenate equally-coded videos and timelapse the video  ===
+# convert mp4 to ts
+for i in *.mp4;do ffmpeg -i $i -c copy -bsf:v h264_mp4toannexb -f mpegts "${i%.*}.ts"; done
+
+# concatenate ts and write mp4
+ffmpeg -i "concat:1.ts|2.ts|3.ts|4.ts|5.ts|6.ts|7.ts|8.ts" -c copy -bsf:a aac_adtstoasc temp.mp4
+
+# timelapse 50%
+ffmpeg -i temp.mp4 -filter_complex "[0:v]setpts=0.5*PTS[v];[0:a]atempo=2.0[a]" -map "[v]" -map "[a]" out.mp4
+
 === crop and rotate a smartphone video from 1280x720 portrait to landscape ===
 * https://video.stackexchange.com/questions/4563/how-can-i-crop-a-video-with-ffmpeg
  ffmpeg -i in.mp4 -filter:v "crop=550:720:500:0,transpose=1" -c:a copy out.mp4
