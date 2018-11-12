@@ -579,6 +579,8 @@ ffmpeg -i infile.mp4 -vcodec copy -af "volume=20dB" output_20dB.mp4
 </pre>
 
 === ffmpeg concatenate equally-coded videos and timelapse the video  ===
+* https://trac.ffmpeg.org/wiki/Concatenate
+
 <pre>
 # convert mp4 to ts
 for i in *.mp4;do ffmpeg -i $i -c copy -bsf:v h264_mp4toannexb -f mpegts "${i%.*}.ts"; done
