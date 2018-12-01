@@ -44,6 +44,10 @@ Show "heavy" directories deeper than /this-dir.... ordered by size, show size in
 === List only one level of subdirectories ===
  find . -maxdepth 1 -type d
 
+=== concatenate files sorted ===
+* https://stackoverflow.com/questions/19388646/concatenate-files-in-order-linux-command
+ cat `ls -- files*.ext | sort -V` > files-all.ext
+
 === Zip all files older than … ===
 Zip (or zip and move) all files older than x days<br/>
 Usage:
