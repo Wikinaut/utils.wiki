@@ -605,6 +605,17 @@ ffmpeg -i temp.mp4 -filter_complex "[0:v]setpts=0.5*PTS[v];[0:a]atempo=2.0[a]" -
 ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21 -threads 0 "video.mp4"
 </pre>
 
+=== How to extract every n-th frame ===
+https://twitter.com/Wikinaut/status/1074964714675994624
+
+How to extract every frame
+* ffmpeg -i in.mp4 img%04d.jpg
+
+How to extract every n-th frame, every keyframe, or frames every n-th second: 
+* https://superuser.com/questions/170619/how-to-extract-frames-using-ffmpeg
+* https://www.bugcodemaster.com/article/extract-images-frame-frame-video-file-using-ffmpeg
+* https://trac.ffmpeg.org/wiki/Create%20a%20thumbnail%20image%20every%20X%20seconds%20of%20the%20video
+
 === Convert a Smartphone's Portrait Video into Landscape, with ffmpeg ===
 * https://photography.tutsplus.com/de/tutorials/how-to-create-horizontal-video-from-vertical-video-in-just-1-step--cms-28102
 <pre>
