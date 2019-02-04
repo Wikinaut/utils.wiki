@@ -484,7 +484,7 @@ dir /usr/local/src/mailvelope/dist/mailvelope.firefox.xpi
 # ogg2mp3.sh
 ogg123 -d wav x.ogg -f out.wav
 ogg123 -d wav x.ogg -f - | lame -q0 -V2 -ms - out.mp3
-ogg123 -d wav x.ogg -f - | lame -q0 --b 256 -ms - out.mp3
+ogg123 -d wav x.ogg -f - | lame -q0 -b 256 -ms - out.mp3
 </pre>
 
 === WMA or MP3 => WAV ===
