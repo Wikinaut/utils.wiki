@@ -874,6 +874,10 @@ Other possibilities and sources:
 * https://www.sejda.com/split-pdf-down-the-middle
 * https://superuser.com/questions/437148/how-to-split-a-pdf-onto-multiple-pages-on-command-line?noredirect=1&lq=1
 
+=== add additional margins to PDF ===
+<pre>
+pdfjam --keepinfo --trim "-10mm -15mm -10mm -15mm" --clip true --suffix "cropped" in.pdf
+</pre>
 
 === scale all pages in  PDF to A4 ===
 
