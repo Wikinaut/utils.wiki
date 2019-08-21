@@ -619,7 +619,7 @@ How to extract every n-th frame, every keyframe, or frames every n-th second:
 * https://trac.ffmpeg.org/wiki/Create%20a%20thumbnail%20image%20every%20X%20seconds%20of%20the%20video
 
 <pre>
-fmpeg -i in.mp4 -vf fps=1/5 img%04d.jpg -hide_banner
+ffmpeg -i in.mp4 -vf fps=1/5 img%04d.jpg -hide_banner
 </pre>
 
 === Cut part from video file without reencoding ===
