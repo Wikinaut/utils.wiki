@@ -692,6 +692,10 @@ ffprobe video.mpg
 ffplay video.mpg
 </pre>
 
+== Audio playlist tools ==
+=== copy playlist files to external drive ===
+* https://forum.videolan.org/viewtopic.php?t=114141
+
 == ImageMagick/Convert Image tools ==
 
 === generate canonical image filenames (filename from EXIF date) ===
