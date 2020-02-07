@@ -564,6 +564,15 @@ sed -e "0,/^Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, E
  mplayer -vc null -vo null -ao pcm:fast:waveheader:file="out.wav" rtsp://stream4.rbb-online/....
  mplayer -dumpstream -dumpfile out.mp3 http://kulturradio.de/livemp3
 
+=== record the browser/system audio output via command line ===
+* https://askubuntu.com/questions/229352/how-to-record-output-to-speakers
+* Command line: https://askubuntu.com/a/850174
+<pre>
+# lookup where the output is sent to
+# pacmd list-sinks | grep -e 'name:' -e 'index' -e 'Speakers'
+parec -d alsa_output.pci-0000_00_1b.0.analog-stereo.monitor | lame -r -V0 - recorded.mp3
+</pre>
+
 === playing with audio pitch correction (i.e. original pitch) ===
  mplayer -af scaletempo <file>
  mplayer -af scaletempo -speed 2.0 <file>
