@@ -706,6 +706,9 @@ ffplay video.mpg
 * https://forum.videolan.org/viewtopic.php?t=114141
 * https://gist.github.com/Wikinaut/8207c752f3f60793989948a7775fbccd
 
+=== mix audio files with crossfades into a single mix file ===
+* https://gist.github.com/Wikinaut/b9c465cc6f5743c2647d4162631035a8
+
 == ImageMagick/Convert Image tools ==
 
 === generate canonical image filenames (filename from EXIF date) ===
