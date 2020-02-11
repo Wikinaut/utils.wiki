@@ -704,6 +704,7 @@ ffplay video.mpg
 == Audio playlist tools ==
 === copy playlist files to external drive ===
 * https://forum.videolan.org/viewtopic.php?t=114141
+* https://gist.github.com/Wikinaut/8207c752f3f60793989948a7775fbccd
 
 == ImageMagick/Convert Image tools ==
 
