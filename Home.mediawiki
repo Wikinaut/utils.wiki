@@ -269,6 +269,10 @@ for i in $(borg list --short $repo);do borg list --format="{archivename} {mode} 
 </pre>
 * see also https://mail.python.org/pipermail/borgbackup/2016q3/000402.html
 
+=== borg mount -o versions ===
+* https://borgbackup.readthedocs.io/en/stable/usage/mount.html
+ borg mount -o versions $repo /tmp/mountpoint
+
 
 == ownCloud ==
 === convert Sqlite to MySQL database ===
