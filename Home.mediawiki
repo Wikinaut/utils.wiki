@@ -265,6 +265,7 @@ mysql> SOURCE <dbname>.sql
 === Multi-archive search for $pattern in $repo ===
 <pre>
 for i in $(borg list --short $repo);do borg list --short $repo::$i "re:.*$pattern";done
+for i in $(borg list --short $repo);do borg list --format="{archivename} {path}{NEWLINE}" $repo::$i "re:.*$pattern";done
 </pre>
 * see also https://mail.python.org/pipermail/borgbackup/2016q3/000402.html
 
