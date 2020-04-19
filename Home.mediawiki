@@ -396,6 +396,12 @@ cd /usr/local/src/gnupg/g10
 # re-import your own private key from step 2
 # check whether your key is complete. If not: restore the backup from step 1
 
+== borg (borgbackup) ==
+* Multi-archive search for $pattern in $repo
+<pre>
+for i in $(borg list --short $repo);do borg list --short $repo::$i "re:.*$pattern";done
+</pre>
+* see also https://mail.python.org/pipermail/borgbackup/2016q3/000402.html
 
 == Enigmail ==
 === How to compile Enigmail for Thunderbird from the sources ===
