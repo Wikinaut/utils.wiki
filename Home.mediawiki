@@ -514,7 +514,7 @@ mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao
 /usr/lib/mplayer/wma2ogg.pl -lame -t mp3 -f <filename.WMA> 
 </pre>
 
-=== Extract audio from video withut transcoding ===
+=== Extract audio from video without transcoding ===
 <pre>
 ffmpeg -i input.mp4 -c:a copy output.m4a
 </pre>
