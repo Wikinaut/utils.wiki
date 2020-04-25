@@ -2,8 +2,11 @@ Code or bash sniplets and useful scripts
 
 == Linux ==
 === Rename files using Regular Expressions ===
-Rename files "from-*.*" to "to-*.*" using Regular Expressions (use IFS=$'\n' makes it working for filenames with space)
-  IFS=$'\n';for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
+Rename files "from-*.*" to "to-*.*" using Regular Expressions
+  for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
+
+=== copy all .pdf files (also with spaces in filenames) to cwd ===
+ IFS=$'\n';for i in $(find . -type f -iname "*.pdf"); do cp "$i" .; done
 
 === Change spaces in filenames to underscores recursively ===
 * https://stackoverflow.com/questions/2709458/how-to-replace-spaces-in-file-names-using-a-bash-script
