@@ -157,6 +157,14 @@ Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_bac
 === dpkg: how to remove all packages marked as rc ===
 https://linuxprograms.wordpress.com/2010/05/12/remove-packages-marked-rc/
 
+
+== RAID1 ==
+
+=== How to replace a failed disk ===
+* https://www.howtoforge.com/tutorial/linux-raid-replace-failed-harddisk/
+* https://blog.stefan-betz.net/2015/09/06/defekte-festplatten-im-linux-software-raid-ersetzen/
+* https://wiki.ubuntuusers.de/gdisk/
+
 == MySQL ==
 === How to set UTF-8 as default character set ===
 * https://stackoverflow.com/questions/3513773/change-mysql-default-character-set-to-utf-8-in-my-cnf
