@@ -562,6 +562,14 @@ lame -ms -V2 -q0 -mp3input in.mp3 out.mp3
 lame -ms -V2 in.mp3 out.mp3
 </pre>
 
+== deshaking video ==
+Use ffmpeg with vidstab: https://github.com/georgmartius/vid.stab
+<pre>
+# pass1
+ffmpeg -i input.mp4 -vf vidstabdetect -f null -
+# pass2
+ffmpeg -i input.mp4 -vf vidstabtransform=crop=black:smoothing=20,unsharp=5:5:0.8:3:3:0.4 output.mp4
+</pre>
 
 === subtitleing ===
 https://stackoverflow.com/questions/8672809/use-ffmpeg-to-add-text-subtitles
