@@ -562,7 +562,7 @@ lame -ms -V2 -q0 -mp3input in.mp3 out.mp3
 lame -ms -V2 in.mp3 out.mp3
 </pre>
 
-== deshaking video ==
+=== deshaking video ===
 Use ffmpeg with vidstab: https://github.com/georgmartius/vid.stab
 <pre>
 # pass1
