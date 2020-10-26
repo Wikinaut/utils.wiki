@@ -51,6 +51,12 @@ Show "heavy" directories deeper than /this-dir.... ordered by size, show size in
 * https://stackoverflow.com/questions/19388646/concatenate-files-in-order-linux-command
  cat `ls -- files*.ext | sort -V` > files-all.ext
 
+=== List files in file1 which are not in file2 ===
+* https://stackoverflow.com/questions/19201029/get-lines-of-file1-which-are-not-in-file2
+<pre>
+comm -23 <(sort file1) <(sort file2)
+</pre>
+
 === Zip all files older than … ===
 Zip (or zip and move) all files older than x days<br/>
 Usage:
