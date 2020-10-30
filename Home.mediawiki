@@ -549,6 +549,12 @@ Here's another fun variation if you like ocean wave sounds (it's not perfect).
 play -n synth brownnoise synth pinknoise mix synth 0 0 0 15 40 80 trapezium amod 0.2 20
 </pre>
 
+=== Spooky noise ===
+* https://twitter.com/climagic/status/1322195345288343558
+<pre>
+play -n synth sin 900 bend 0.3,800,1 bend 1.2,-150,1 trim 0 3.5 reverb -w 
+</pre>
+
 === text-to-speech ===
 <pre>
 espeak -f <filename.txt> -s 150 -vde --stdout | lame -h -V2 - "filename.mp3"
