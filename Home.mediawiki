@@ -51,6 +51,11 @@ Show "heavy" directories deeper than /this-dir.... ordered by size, show size in
 * https://stackoverflow.com/questions/19388646/concatenate-files-in-order-linux-command
  cat `ls -- files*.ext | sort -V` > files-all.ext
 
+=== Delete duplicate lines - make files unique ===
+<pre>
+sort infile | uniq > outfile
+</pre>
+
 === List files in file1 which are not in file2 ===
 * https://stackoverflow.com/questions/19201029/get-lines-of-file1-which-are-not-in-file2
 <pre>
