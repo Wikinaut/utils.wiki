@@ -560,6 +560,12 @@ play -n synth brownnoise synth pinknoise mix synth 0 0 0 15 40 80 trapezium amod
 play -n synth sin 900 bend 0.3,800,1 bend 1.2,-150,1 trim 0 3.5 reverb -w 
 </pre>
 
+=== Alarm sound ===
+* https://twitter.com/climagic/status/1334930327639355398
+<pre>
+play -n synth 0.5 saw 300-2000 repeat - vol 0.5
+</pre>
+
 === text-to-speech ===
 <pre>
 espeak -f <filename.txt> -s 150 -vde --stdout | lame -h -V2 - "filename.mp3"
