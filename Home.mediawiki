@@ -596,6 +596,14 @@ ffmpeg -i input.mp4 -vf vidstabdetect -f null -
 ffmpeg -i input.mp4 -vf vidstabtransform=crop=black:smoothing=20,unsharp=5:5:0.8:3:3:0.4 output.mp4
 </pre>
 
+=== remove station logos ===
+https://www.martin-riedl.de/2019/08/10/remove-station-logo-from-video-using-ffmpeg/
+
+How to remove two station logos, starting at 10' and processing  15 seconds only:
+<pre>
+ffmpeg -i in.mp4 -ss 00:10:00 -vf "delogo=x=1100:y=47:w=121:h=46,delogo=x=87:y=47:w=46:h=56" -t 15 out.mp4
+</pre>
+
 === subtitleing ===
 https://stackoverflow.com/questions/8672809/use-ffmpeg-to-add-text-subtitles
 http://stackoverflow.com/a/13125122/731798
