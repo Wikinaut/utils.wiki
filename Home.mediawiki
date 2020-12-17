@@ -13,6 +13,17 @@ Rename files "from-*.*" to "to-*.*" using Regular Expressions
 requires /usr/bin/rename (a Perl script):
  sudo find . -depth -name "* *" -execdir rename 's/ /_/g' "{}" \;
 
+
+=== How to add line numbers "#### " to every line in a text file ===
+* https://twitter.com/Wikinaut/status/1339542686387359747
+<pre>
+nl -w4 -n rz -s ' ' text.txt
+
+-w4: 4 digits
+-n rz: leading zeroes
+-s ' ': separated by a single space
+</pre>
+
 === Delete files older than … ===
 Delete files older than 30 days
  find . -mtime +30 -print0 | xargs -0 rm
@@ -1086,3 +1097,5 @@ old:
 == lumen to watt ==
 * http://www.rapidtables.com/calc/light/how-watt-to-lumen.htm
 
+== Leetspeek online generator ==
+http://www.robertecker.com/hp/research/leet-converter.php
