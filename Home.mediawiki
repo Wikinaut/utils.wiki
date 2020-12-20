@@ -723,6 +723,17 @@ How to extract every n-th frame, every keyframe, or frames every n-th second:
 ffmpeg -i in.mp4 -vf fps=1/5 img%04d.jpg -hide_banner
 </pre>
 
+=== How to overlay/watermark a movie ===
+* https://twitter.com/Wikinaut/status/1340666349060829184
+
+Add an overlay.png (here: the mask with a transparent background) to a movie (in.mp4):
+
+<pre>
+ffmpeg -i in.mp4 %04d.split.png
+for i in *.split.png; do composite -gravity center overlay.png $i $i.png;done
+ffmpeg -pattern_type glob -i '*.png.png' -c:v libx264 -r 25 -pix_fmt yuv420p "out.mp4"
+</pre>
+
 === Cut part from video file without reencoding ===
 
 * https://superuser.com/questions/377343/cut-part-from-video-file-from-start-position-to-end-position-with-ffmpeg
