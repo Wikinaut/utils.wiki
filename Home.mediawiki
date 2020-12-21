@@ -734,6 +734,14 @@ for i in *.split.png; do composite -gravity center overlay.png $i $i.png;done
 ffmpeg -pattern_type glob -i '*.png.png' -c:v libx264 -r 25 -pix_fmt yuv420p "out.mp4"
 </pre>
 
+Single line version:
+* https://twitter.com/Wikinaut/status/1340931518479409153
+* https://video.stackexchange.com/questions/12105/add-an-image-overlay-in-front-of-video-using-ffmpeg
+
+<pre>
+ffmpeg -i in.mp4 -i overlay.png -filter_complex "[0:v][1:v] overlay=0:0" -pix_fmt yuv420p -c:a copy ou
+</pre>
+
 === Cut part from video file without reencoding ===
 
 * https://superuser.com/questions/377343/cut-part-from-video-file-from-start-position-to-end-position-with-ffmpeg
