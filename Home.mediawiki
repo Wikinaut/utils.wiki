@@ -564,6 +564,12 @@ ffmpeg -i in.mp4 -movflags faststart -acodec copy -vcodec copy out.mp4
 </pre>
 The -movflags faststart parameter is what tells ffmpeg to reorder the MP4 video atoms so that moov is at the start. We are also instructing ffmpeg to copy the video and audio data instead of re-encoding them, so nothing gets altered.
 
+=== recreate timestamps ===
+* 
+<pre>
+ffmpeg -r 25 -i in.webm -strict -2 -c copy out.mp4
+</pre>
+
 === Ocean Wave sound ===
 * https://twitter.com/voldemortensen/status/1309216097749540864
 
