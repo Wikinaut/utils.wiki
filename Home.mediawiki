@@ -858,6 +858,17 @@ convert in.png -define jpeg:extent=2MB out-2MB.jpg
 mogrify -define jpeg:extent=2MB *.jpg
 </pre>
 
+=== color operations ===
+Determine the average color of an image and create a 32x32 square with that color.
+* https://twitter.com/climagic/status/1310750853914071041 Determine the dominant color of .png images in your Pictures directory by reducing it's size to 1 pixel, do 4 images at once and save the text output.
+* https://superuser.com/questions/576949/getting-the-predominant-colour-in-an-image
+* https://legacy.imagemagick.org/Usage/quantize/
+* https://github.com/culturevis/imageplot ImagePlot is a free software tool that visualizes collections of images and video of any size. It is implemented as a macro which works with the open source image processing program ImageJ.
+
+<pre>
+convert input.png -colors 256  -scale 1x1\! -scale 32x32 average-color-tile-32x32.png
+</pre>
+
 === How to make an animated gif ===
 * https://itila.blogspot.de/2010/02/how-to-make-animated-gif-with-small.html
 * https://www.imagemagick.org/Usage/anim_basics/
