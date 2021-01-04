@@ -5,6 +5,9 @@ Code or bash sniplets and useful scripts
 Rename files "from-*.*" to "to-*.*" using Regular Expressions
   for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
 
+=== Rename files with dates dd.mm.yyyy to yyyymmdd_ ===
+  for i in *; do mv "$i" "`echo $i | sed -e "s/^\(.*\)\([0-9]\{2\}\)\.\([0-9]\{2\}\)\.\([0-9]\{4\}\)\(.*\)$/\4\3\2_\0/;s/PDF/pdf/"`"; done
+
 === copy all .pdf files (also with spaces in filenames) to cwd ===
  IFS=$'\n';for i in $(find . -type f -iname "*.pdf"); do cp "$i" .; done
 
