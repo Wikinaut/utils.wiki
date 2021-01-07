@@ -1151,3 +1151,7 @@ old:
 
 == Leetspeek online generator ==
 http://www.robertecker.com/hp/research/leet-converter.php
+
+== sed ==
+* replace twitterurls
+sed -e 's/twitter.com\/\(.*\?\)\/status\/\([0-9]\+\)/twitter.com\/i\/status\/\2/' infile
