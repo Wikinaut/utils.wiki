@@ -188,6 +188,16 @@ Boot requirements: see also https://wiki.archlinux.org/index.php/Full_system_bac
 === dpkg: how to remove all packages marked as rc ===
 https://linuxprograms.wordpress.com/2010/05/12/remove-packages-marked-rc/
 
+== using Timeshift with RAID ==
+* https://github.com/teejee2008/timeshift/issues/249#issuecomment-566992497
+<pre>
+just use
+sudo timeshift --list-devices to list availables devices (including raid partitions)
+and then
+sudo timeshift --snapshot-device /dev/mdXXX with correct device name to set your backup destination
+
+The interface still doesn't list the partition but the backup seems ok
+</pre>
 
 == RAID1 ==
 
