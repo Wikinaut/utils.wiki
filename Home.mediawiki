@@ -669,6 +669,10 @@ ffmpeg -i "video-without-subtitles.mp4" -vf ass="subtitle-textfile.ass" -c:v lib
 </pre>
 
 <pre>
+ffmpeg -i in.mp4 -vf subtitles=in.srt out.mp4
+</pre>
+
+<pre>
 !#/bin/bash
 for i in *.ass do
   # encode ("burn") subtitle files into video files
