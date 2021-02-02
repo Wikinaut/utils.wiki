@@ -585,10 +585,11 @@ The -movflags faststart parameter is what tells ffmpeg to reorder the MP4 video 
 
 
 === transcode audio into a video for twitter ===
-https://twitter.com/Wikinaut/status/1355314141519618051
+* https://twitter.com/Wikinaut/status/1355314141519618051
+* use I-frames only to minimize play length; apply filte option to enable loop-playing
 
 <pre>
-ffmpeg -loop 1 -i dummyimage.png -i audio.mp3 -shortest -c:v libx264 -pix_fmt yuv420p -c:a aac video-fuer-twitter.mp4
+ffmpeg -loop 1 -i dummyimage.png -i audio.mp3 -filter_complex "loop=-1:1:0" -c:v libx264 -x264-params keyint=1 -shortest -pix_fmt yuv420p -c:a aac video-fuer-twitter.mp4
 </pre>
 
 === recreate timestamps ===
