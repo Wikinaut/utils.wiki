@@ -747,6 +747,12 @@ ffmpeg -i in.mp4 -x264-params keyint=5:scenecut=0 -filter_complex "[0:v]setpts=0
 * https://video.stackexchange.com/questions/4563/how-can-i-crop-a-video-with-ffmpeg
  ffmpeg -i in.mp4 -filter:v "crop=550:720:500:0,transpose=1" -c:a copy out.mp4
 
+=== rotate a video ===
+* https://stackoverflow.com/questions/3937387/rotating-videos-with-ffmpeg
+* https://gist.github.com/cmlewis/f950d876171a11703f89
+
+ ffmpeg -i in.mp4 -metadata:s:v rotate="-90" -codec copy out.mp4
+
 === AVI => MPEG4 ===
 <pre>
 ffmpeg -i "video.mpg.AVI" -acodec libfaac -ac 2 -ab 128k -vcodec libx264 -crf 21 -threads 0 "video.mp4"
