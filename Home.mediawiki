@@ -572,9 +572,9 @@ mplayer -vc null -vo null -af resample=44100 -ao pcm:fast -ao pcm:waveheader -ao
 /usr/lib/mplayer/wma2ogg.pl -lame -t mp3 -f <filename.WMA> 
 </pre>
 
-=== Extract audio from video without transcoding ===
+=== Extract aac audio from video without transcoding ===
 <pre>
-ffmpeg -i input.mp4 -c:a copy output.m4a
+ffmpeg -i input.mp4 -c copy -map 0:a:0 output.aac (or output.m4a)
 </pre>
 
 === concatenate mp4 ===
