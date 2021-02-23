@@ -5,6 +5,9 @@ Code or bash sniplets and useful scripts
 Rename files "from-*.*" to "to-*.*" using Regular Expressions
   for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
 
+=== Renumbering files with leading zeroes ====
+  j=0;for i in *;do ((j++));mv $i $(printf "%04d\n" $j).jpg; done
+
 === Rename files with dates dd.mm.yyyy to yyyymmdd_ ===
   for i in *; do mv "$i" "`echo $i | sed -e "s/^\(.*\)\([0-9]\{2\}\)\.\([0-9]\{2\}\)\.\([0-9]\{4\}\)\(.*\)$/\4\3\2_\0/;s/PDF/pdf/"`"; done
 
