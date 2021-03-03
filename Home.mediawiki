@@ -1208,3 +1208,9 @@ http://www.robertecker.com/hp/research/leet-converter.php
 == sed ==
 * replace twitterurls
 sed -e 's/twitter.com\/\(.*\?\)\/status\/\([0-9]\+\)/twitter.com\/i\/status\/\2/' infile
+
+== sed: sed: joining lines depending on pattern starting on the second one ==
+* https://stackoverflow.com/a/10002241
+<pre>
+sed 'N;s/\npattern/pattern/;P;D' file
+</pre>
