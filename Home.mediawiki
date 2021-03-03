@@ -5,6 +5,20 @@ Code or bash sniplets and useful scripts
 Rename files "from-*.*" to "to-*.*" using Regular Expressions
   for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
 
+=== add a prefix and directory name to filenames ===
+* https://askubuntu.com/questions/999027/add-to-a-prefix-filename-the-name-of-its-directory
+<pre>
+for folder in *; do
+  if [ -d "$folder" ]; then
+    cd "$folder"
+    for file in *; do
+      mv -- "$file" "${folder}_$file"
+    done
+    cd ..
+  fi
+done
+</pre>
+
 === Renumbering files with leading zeroes ===
   j=0;for i in *;do ((j++));mv $i $(printf "%04d\n" $j).jpg; done
 
