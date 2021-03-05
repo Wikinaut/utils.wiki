@@ -606,6 +606,11 @@ ffmpeg -i in.mp4 -movflags faststart -acodec copy -vcodec copy out.mp4
 </pre>
 The -movflags faststart parameter is what tells ffmpeg to reorder the MP4 video atoms so that moov is at the start. We are also instructing ffmpeg to copy the video and audio data instead of re-encoding them, so nothing gets altered.
 
+=== remove or set mp4 metadata information ===
+* https://trac.ffmpeg.org/ticket/6507 ffmpeg always leaves "encoder: Lavf57.75.100"
+<pre>
+ffmpeg -i in.mp4 -c:v copy -c:a copy -metadata encoder="" -fflags +bitexact out.mp4 
+</pre>
 
 === transcode audio into a video for twitter ===
 * https://twitter.com/Wikinaut/status/1355314141519618051
