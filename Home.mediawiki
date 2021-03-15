@@ -33,7 +33,6 @@ done
 requires /usr/bin/rename (a Perl script):
  sudo find . -depth -name "* *" -execdir rename 's/ /_/g' "{}" \;
 
-
 === How to add line numbers "#### " to every line in a text file ===
 * https://twitter.com/Wikinaut/status/1339542686387359747
 <pre>
@@ -68,8 +67,8 @@ find . -name \*.gz -print0 | xargs -0 zgrep -i -E "(ne.dle1|needle2)"
 
 === Show heavy directories ===
 Show "heavy" directories deeper than /this-dir.... ordered by size, show size in Megabytes (M) or Gigabytes (G)
- du -BM /this-dir | sort -nr | head -n 20
- du -BG /this-dir | sort -nr | head -n 20
+ sudo du -BM / | sort -nr | head -n 40
+ sudo du -BG / | sort -nr | head -n 40
 
 === Show top level directory size only, and print on printer ===
  du -h --max-depth=1 | lpr
