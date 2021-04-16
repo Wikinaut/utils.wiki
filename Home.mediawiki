@@ -1035,6 +1035,39 @@ https://www.youtube.com/watch?v=KRkx8kjmXZw
 
 </pre>
 
+=== extend or crop canvas to a multiple of 32 ===
+<pre>
+#!/bin/bash
+
+if [ $# -lt 1 ]; then
+   echo "extend-crop-background <imagefile> [modulus [extent]]"
+   echo "Extend or crop image to a multiple of modulus ±'extent'"
+   echo
+   echo "modulus: default 32"
+   echo "extent: default=modulus"
+   echo
+   echo "Examples:"
+   echo "extend-crop-background in.jpg 32"
+   echo "extend-crop-background in.jpg 32 -32"
+   echo "extend-crop-background in.jpg 100 -32"
+   exit
+fi
+
+magick "$1" \
+  -background none \
+  -gravity center \
+  -set option:xmod "${2:-32}" \
+  -set option:zz "$3" \
+  -set wx '%[fx:mod(w,xmod)==0?w:w-mod(w,xmod)+zz+xmod]' \
+  -set hx '%[fx:mod(h,xmod)==0?h:h-mod(h,xmod)+zz+xmod]' \
+  -extent '%[wx]x%[hx]' \
+  -set filename:mod '%[xmod]' \
+  -set filename:size '%wx%h' \
+  -set filename:name '%t' \
+  '%[filename:name]_mod%[filename:mod]-%[filename:size].png'
+</pre>
+
+
 == Puppeteer ==
 === Sandbox under debian ===
 * https://github.com/puppeteer/puppeteer/blob/master/docs/troubleshooting.md#recommended-enable-user-namespace-cloning
