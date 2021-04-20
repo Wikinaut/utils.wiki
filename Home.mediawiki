@@ -1257,3 +1257,7 @@ sed -e 's/twitter.com\/\(.*\?\)\/status\/\([0-9]\+\)/twitter.com\/i\/status\/\2/
 <pre>
 sed 'N;s/\npattern/pattern/;P;D' file
 </pre>
+
+== Raspberry Pi ==
+=== autostart methods ===
+http://raspberry.tips/raspberrypi-einsteiger/raspberry-pi-autostart-von-skripten-und-programmen-einrichten
