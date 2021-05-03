@@ -924,6 +924,13 @@ montage *.jpg -thumbnail 1200x1200 -set caption %f -background grey40 -pointsize
 for i in *.pdf; do convert -thumbnail "1000x1000>" $i[0] ${i%.pdf}.png; done 
 </pre>
 
+=== convert pdf to image with high resolution ===
+* https://stackoverflow.com/a/13784772
+* https://stackoverflow.com/questions/6605006/convert-pdf-to-image-with-high-resolution
+<pre>
+convert -density 300 -trim in.pdf -quality 100 %d.png
+</pre>
+
 === create jpg file with about 2 MB size ===
 <pre>
 convert in.png -define jpeg:extent=2MB out-2MB.jpg
