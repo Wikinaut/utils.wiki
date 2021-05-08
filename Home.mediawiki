@@ -1268,3 +1268,32 @@ sed 'N;s/\npattern/pattern/;P;D' file
 == Raspberry Pi ==
 === autostart methods ===
 http://raspberry.tips/raspberrypi-einsteiger/raspberry-pi-autostart-von-skripten-und-programmen-einrichten
+
+
+== Nextcloud ==
+=== jobs were killed ===
+* https://help.nextcloud.com/t/nach-update-auf-21-occ-auf-kommandozeile-ohne-funktion/109987/4
+Jobs are killed after upgrade to 21? Set
+
+In /etc/php/7.3/cli/php.ini:
+<pre>
+apc.enable_cli=1
+</pre>
+
+=== CORS header ===
+* https://rocket.events.ccc.de/channel/workadventure?msg=3oEiPK4wdKpbcZXjA
+
+If you want to openWebsite a shared video on an NEXTCLOUD instance, a change is needed. 
+Add the rC3-Domain/s!
+
+In /lib/public/AppFramework/Http/ContentSecurityPolicy.php:
+<pre>
+/** @var array Domains which can embed this Nextcloud instance */
+protected $allowedFrameAncestors = [
+'\'self\'',
+'test.visit.at.wa-test.rc3.cccv.de',
+];
+</pre>
+Source: https://return2.net/nextcloud-enable-external-iframe/
+
+
