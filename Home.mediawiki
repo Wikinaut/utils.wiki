@@ -1272,10 +1272,17 @@ http://raspberry.tips/raspberrypi-einsteiger/raspberry-pi-autostart-von-skripten
 
 == Nextcloud ==
 === jobs were killed ===
-* https://help.nextcloud.com/t/nach-update-auf-21-occ-auf-kommandozeile-ohne-funktion/109987/4
-Jobs are killed after upgrade to 21? Set
+Jobs are killed after upgrade to 21?
 
-In /etc/php/7.3/cli/php.ini:
+* https://help.nextcloud.com/t/nach-update-auf-21-occ-auf-kommandozeile-ohne-funktion/109987/4
+* https://help.nextcloud.com/t/solved-occ-command-php-fatal-error-allowed-memory-size-of-xxx-bytes-exhausted/108521/17
+
+/etc/php/8.0/cli/conf.d/20-apcu.ini:
+<pre>
+apc.enable_cli=1
+</pre>
+
+or in /etc/php/7.3/cli/php.ini:
 <pre>
 apc.enable_cli=1
 </pre>
