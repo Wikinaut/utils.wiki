@@ -657,6 +657,13 @@ play -n synth 0.5 saw 300-2000 repeat - vol 0.5
 espeak -f <filename.txt> -s 150 -vde --stdout | lame -h -V2 - "filename.mp3"
 </pre>
 
+Google Android TTS https://elinux.org/RPi_Text_to_Speech_(Speech_Synthesis)
+
+<pre>
+sudo apt-get install libttspico-utils
+pico2wave -w out.wav -l de-DE "Deutschlandradio Kultur" && aplay out.wav
+</pre>
+
 === transcoding ===
 Filme transkodieren
 * http://www.zoharbabin.com/build-and-install-ffmpeg-and-x264-on-debian-squeeze-the-dumb-guide
