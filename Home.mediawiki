@@ -160,6 +160,9 @@ grep "^processor" /proc/cpuinfo
  lsb_release -a
  hostnamectl
 
+=== Show BIOS version ===
+ sudo dmidecode -t bios
+
 === remount read/write ===
 <pre>
 mount -o remount,rw /media/user/device /media/user/device
