@@ -952,6 +952,20 @@ ffplay video.mpg
 === mix audio files with crossfades into a single mix file ===
 * https://gist.github.com/Wikinaut/b9c465cc6f5743c2647d4162631035a8
 
+
+=== Convert Webp images ===
+* https://www.heise.de/select/ct/2020/23/2014911062626139067
+<pre>
+Ich vergesse ständig, wie das Kommandozeilen-Tool zur Umwandlung von Webp-Bildern in ein richtiges Bildformat heißt.
+
+Ein Aufruf nach dem Muster man -k <stichwort> zeigt alle Befehle zu einem Stichwort an, so liefert etwa man -k webp unter anderem:
+
+cwebp (1)   - compress an image file to a WebP file
+dwebp (1)   - decompress a WebP file to an image file
+
+Der Suchbegriff funktioniert als regulärer Ausdruck, sodass Sie auch zum Beispiel nach web'.\*' suchen können. Alternativ zum man-Kommando können Sie auch den Befehl apropos verwenden. (ju@ct.de) 
+</pre>
+
 == ImageMagick/Convert Image tools ==
 
 === generate canonical image filenames (filename from EXIF date) ===
