@@ -751,7 +751,6 @@ sed -e "0,/^Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, E
  mplayer -dumpstream -dumpfile out.mp3 http://kulturradio.de/livemp3
 
 
-
 === Videos mit allen Untertiteln umkodieren ===
 * https://www.heise.de/select/ct/2021/25/2031014520613366144
 <pre>
@@ -779,6 +778,10 @@ Stream #0:17 -> #0:3 (copy)
 
 Zu beachten ist dabei, dass ffmpeg die Streams nach Typen getrennt zählt und dabei jeweils bei 0 beginnt. Aufgrund der vorangestellten Video- (0) und Audio-Streams (1) muss man den Stream Nummer 17 mit den deutschen Texten deshalb als 15. Untertitel-Stream (s:15) spezifizieren. Ein Aufruf von ffmpeg -i <videofile> zeigt Ihnen übrigens, was sich in welchen Streams befindet. (ju@ct.de) 
 </pre>
+
+=== Record a screencast ===
+* https://wiki.ubuntuusers.de/Screencasts/
+Gnome: Strg+Alt+Shift+R
 
 === record the browser/system audio output via command line ===
 * https://askubuntu.com/questions/229352/how-to-record-output-to-speakers
