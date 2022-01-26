@@ -782,6 +782,10 @@ Zu beachten ist dabei, dass ffmpeg die Streams nach Typen getrennt zählt und da
 === Record a screencast ===
 * https://wiki.ubuntuusers.de/Screencasts/
 Gnome: Strg+Alt+Shift+R
+* gsettings get org.gnome.settings-daemon.plugins.media-keys max-screencast-length
+
+Set max screencast length to 7200 seconds:
+* gsettings set org.gnome.settings-daemon.plugins.media-keys max-screencast-length 7200
 
 === record the browser/system audio output via command line ===
 * https://askubuntu.com/questions/229352/how-to-record-output-to-speakers
