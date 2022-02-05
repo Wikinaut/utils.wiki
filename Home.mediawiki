@@ -5,6 +5,15 @@ Code or bash sniplets and useful scripts
 Rename files "from-*.*" to "to-*.*" using Regular Expressions
   for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
 
+
+=== To move all files to elsewhere, but not folders ===
+* https://askubuntu.com/a/172634
+
+If you are interested in moving all files (but not folders) from Downloads folder to Videos folder, use this command
+<pre>
+find ~/Downloads/ -type f -print0 | xargs -0 mv -t ~/Videos
+</pre>
+
 === add a prefix and directory name to filenames ===
 * https://askubuntu.com/questions/999027/add-to-a-prefix-filename-the-name-of-its-directory
 <pre>
