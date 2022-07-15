@@ -71,7 +71,7 @@ For example:
 === grep in gz files ===
 * https://unix.stackexchange.com/questions/187742/how-do-i-grep-recursively-through-gz-files
 <pre>
-find . -name \*.gz -print0 | xargs -0 zgrep -i -E "(ne.dle1|needle2)"
+find . -name "*.gz" -print0 | xargs -0 zgrep -i -E "(ne.dle1|needle2)"
 </pre>
 
 === Show heavy directories ===
