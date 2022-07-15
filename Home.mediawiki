@@ -14,6 +14,9 @@ If you are interested in moving all files (but not folders) from Downloads folde
 find ~/Downloads/ -type f -print0 | xargs -0 mv -t ~/Videos
 </pre>
 
+=== delete (or mark with ".keep") doublure files with same md5 but the oldest ===
+find . -type f -iname "*.umap" -print0 | xargs -0 -i md5sum {} | sort | uniq -w 32  --all-repeated=separate | uniq -w 32 | awk 'NF {print $2}' | xargs -I{} echo mv {} {}.keep
+
 === add a prefix and directory name to filenames ===
 * https://askubuntu.com/questions/999027/add-to-a-prefix-filename-the-name-of-its-directory
 <pre>
