@@ -46,7 +46,8 @@ requires /usr/bin/rename (a Perl script):
  sudo find . -depth -name "* *" -execdir rename 's/ /_/g' "{}" \;
 
 === How to add line numbers "#### " to every line in a text file ===
-* https://twitter.com/Wikinaut/status/1339542686387359747
+* https://twitter.com/Wikinaut/status/1339542686387359747ffmpeg -i output0.mp3 -map_metadata -1 -write_xing 0 -id3v2_version 0 -c copy output00.mp3
+
 <pre>
 nl -w4 -n rz -s ' ' text.txt
 
@@ -2388,8 +2389,9 @@ ffplay video.mpg
 </pre>
 
 === remove id3 Tags and library string ===
+<pre>
 ffmpeg -i in.mp3 -map_metadata -1 -write_xing 0 -id3v2_version 0 -c copy out.mp3
-
+</pre>
 
 == Audio playlist tools ==
 === copy playlist files to external drive ===
