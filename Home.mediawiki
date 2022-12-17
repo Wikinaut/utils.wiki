@@ -598,6 +598,8 @@ dir /usr/local/src/mailvelope/dist/mailvelope.firefox.xpi
 </pre>
 
 == Audio and Video transcoding and decoding ==
+* https://exmediawiki.khm.de/index.php/Ffmpeg
+
 === OGG => WAV => MP3 ===
 <pre>
 # script:
