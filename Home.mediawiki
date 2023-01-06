@@ -896,6 +896,9 @@ How to extract every n-th frame, every keyframe, or frames every n-th second:
 ffmpeg -i in.mp4 -vf fps=1/5 img%04d.jpg -hide_banner
 </pre>
 
+=== How to "fax a video" ? ===
+* https://gist.github.com/Wikinaut/091938db77406bfc0cd45d78477ec5c1
+
 === How to overlay/watermark a movie ===
 * https://twitter.com/Wikinaut/status/1340666349060829184
 
