@@ -762,6 +762,8 @@ ffmpeg -i 1.srt 1.ass
 ffmpeg -i "video-without-subtitles.mp4" -vf ass="subtitle-textfile.ass" -c:v libx264 -r 25 -pix_fmt yuv420p "video-with-subtitles.mp4"
 </pre>
 
+=== How to burn subtitles into video ===
+* https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo
 <pre>
 ffmpeg -i in.mp4 -vf subtitles=in.srt out.mp4
 </pre>
