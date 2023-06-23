@@ -764,12 +764,15 @@ ffmpeg -i "video-without-subtitles.mp4" -vf ass="subtitle-textfile.ass" -c:v lib
 
 === How to burn subtitles into video ===
 * https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo
+* https://www.bannerbear.com/blog/how-to-add-subtitles-to-a-video-with-ffmpeg-5-different-styles/
+
 <pre>
 ffmpeg -i in.mp4 -vf subtitles=in.srt out.mp4
 </pre>
 
+<pre>
 ffmpeg -i in.mp4 -vf "subtitles=in.srt:force_style='PrimaryColour=&H00ffff&,FontSize=18,OutlineColour=H40000000&,BorderStyle=3,Spacing=1.0,BackColour=Black,Outline=1'" out.mp4
-
+</pre>
 
 
 <pre>
