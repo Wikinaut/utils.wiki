@@ -768,6 +768,10 @@ ffmpeg -i "video-without-subtitles.mp4" -vf ass="subtitle-textfile.ass" -c:v lib
 ffmpeg -i in.mp4 -vf subtitles=in.srt out.mp4
 </pre>
 
+ffmpeg -i in.mp4 -vf "subtitles=in.srt:force_style='PrimaryColour=&H00ffff&,FontSize=18,OutlineColour=H40000000&,BorderStyle=3,Spacing=1.0,BackColour=Black,Outline=1'" out.mp4
+
+
+
 <pre>
 !#/bin/bash
 for i in *.ass do
