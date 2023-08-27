@@ -1981,6 +1981,11 @@ dwebp (1)   - decompress a WebP file to an image file
 Der Suchbegriff funktioniert als regulärer Ausdruck, sodass Sie auch zum Beispiel nach web'.\*' suchen können. Alternativ zum man-Kommando können Sie auch den Befehl apropos verwenden. (ju@ct.de) 
 </pre>
 
+== Copy an image out of your clipboard to a file ==
+<pre>
+$ xclip -sel clip -t image/png -o > image.png
+</pre>
+
 == ImageMagick/Convert Image tools ==
 
 === generate canonical image filenames (filename from EXIF date) ===
