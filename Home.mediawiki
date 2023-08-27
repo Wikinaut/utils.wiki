@@ -676,6 +676,12 @@ fmpeg -loop 1 -framerate 25 -i stillimage.png -i audio.wav -filter_complex "loop
 ffmpeg -r 25 -i in.webm -strict -2 -c copy out.mp4
 </pre>
 
+
+=== Partially downloading videos from Youtube with ffmpeg ===
+
+https://til.simonwillison.net/macos/downloading-partial-youtube-videos
+
+
 === Ocean Wave sound ===
 * https://twitter.com/voldemortensen/status/1309216097749540864
 
