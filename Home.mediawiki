@@ -243,6 +243,12 @@ sudo timeshift --snapshot-device /dev/mdXXX with correct device name to set your
 The interface still doesn't list the partition but the backup seems ok
 </pre>
 
+== sed ==
+=== delete string at line ends and remove the line break ===
+<pre>
+sed ':a;N;$!ba;s/string\n//g' <file>
+</pre>
+
 == RAID1 ==
 
 === How to replace a failed disk ===
