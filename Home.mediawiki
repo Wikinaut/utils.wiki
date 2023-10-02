@@ -654,6 +654,11 @@ The -movflags faststart parameter is what tells ffmpeg to reorder the MP4 video 
 ffmpeg -i in.mp4 -c:v copy -c:a copy -metadata encoder="" -fflags +bitexact out.mp4 
 </pre>
 
+=== convert mkv to mp4 ===
+<pre>
+ffmpeg -i infile.mkv -c copy outfile.mp4
+</pre>
+
 === transcode video for twitter ===
 * https://gist.github.com/nikhan/26ddd9c4e99bbf209dd7
 <pre>
