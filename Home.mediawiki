@@ -2011,6 +2011,11 @@ The -P option preserves the original file modification date.
 alias r2d='exiftool -P -d %Y%m%d-%H%M%S%%-c.%%e "-FileName<DateTimeOriginal"'
 </pre>
 
+<pre>
+exiftool -ext jpg '-FileName<CreateDate' -d %Y%m%d_%H%M%S%%-c.%%e .
+</pre>
+
+
 === Create a polaroid-style overview image ===
 <pre>
 montage *.jpg -thumbnail 1200x1200 -set caption %f -background grey40 -pointsize 40 +polaroid -background white -geometry +1+1 -tile 10x20 -title "caption text" polaroid.jpg
