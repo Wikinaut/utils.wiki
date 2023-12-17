@@ -1,10 +1,16 @@
 Code or bash sniplets and useful scripts
 
 == Linux ==
-=== Rename files using Regular Expressions ===
-Rename files "from-*.*" to "to-*.*" using Regular Expressions
+=== Rename filenames using Regular Expressions ===
+Rename filenames (without spaces) "from-*.*" to "to-*.*" using Regular Expressions
   for i in *; do mv "$i" "`echo $i | sed "s/from-/to-/"`"; done
 
+=== Rename filenames from file creation dates ===
+Rename filenames (without spaces) to filenames with creation date (YYYYMMDD-HHMMSS)
+  for i in *; do mv "$i" "`stat -c %Y $i | awk '{print strftime("%Y%m%d-%H%M%S", $1)}'`".${i#*.}; done
+
+=== Rename media from their image creation dates ===
+  exiftool -d %Y%m%d-%H%M%S%%-c.%%e "-FileName<DateTimeOriginal" <filename>
 
 === To move all files to elsewhere, but not folders ===
 * https://askubuntu.com/a/172634
