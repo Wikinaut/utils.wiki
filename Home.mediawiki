@@ -12,6 +12,10 @@ Rename filenames (without spaces) to filenames with creation date (YYYYMMDD-HHMM
 === Rename media from their image creation dates ===
   exiftool -d %Y%m%d-%H%M%S%%-c.%%e "-FileName<DateTimeOriginal" <filename>
 
+=== Update any photo that doesn't have DateTimeOriginal to have it based on file modify date ===
+  exiftool '-datetimeoriginal<filemodifydate' -if '(not $datetimeoriginal or ($datetimeoriginal eq "0000:00:00 00:00:00")) and ($filetype eq "JPEG")' .
+* https://gist.github.com/rjames86/33b9af12548adf091a26
+
 === To move all files to elsewhere, but not folders ===
 * https://askubuntu.com/a/172634
 
