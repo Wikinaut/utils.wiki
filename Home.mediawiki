@@ -1,5 +1,5 @@
 Code or bash sniplets and useful scripts
-
+__NOTOC__
 = Remark: something went wrong when editing some time ago and some parts are duplicated (or even worse) =
 
 __TOC__
