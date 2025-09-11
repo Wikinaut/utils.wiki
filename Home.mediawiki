@@ -1,6 +1,6 @@
 Code or bash sniplets and useful scripts
 
-### Remark: something went wrong when editing some time ago and some parts are duplicated (or even worse)
+= Remark: something went wrong when editing some time ago and some parts are duplicated (or even worse) =
 
 == Linux ==
 === Rename filenames using Regular Expressions ===
