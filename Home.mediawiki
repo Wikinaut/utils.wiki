@@ -2,6 +2,7 @@ Code or bash sniplets and useful scripts
 
 = Remark: something went wrong when editing some time ago and some parts are duplicated (or even worse) =
 
+__TOC__
 == Linux ==
 === Rename filenames using Regular Expressions ===
 Rename filenames (without spaces) "from-*.*" to "to-*.*" using Regular Expressions
