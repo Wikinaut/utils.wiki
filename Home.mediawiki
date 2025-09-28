@@ -99,6 +99,9 @@ Show "heavy" directories deeper than /this-dir.... ordered by size, show size in
 === Show top level directory size only, and print on printer ===
  du -h --max-depth=1 | lpr
 
+=== Show summary of current subdirectories' sizes *wiki ===
+ du *wiki -sh
+
 === Show number of files in a subdirectory ===
  find /this-dir -type f | wc -l
  find . -type f | wc -l
